@@ -1,0 +1,62 @@
+{
+  "currency": "XOF",
+  "currency_label": "FCFA",
+  "menu_status": "awaiting_official_menu",
+  "note": "Les catégories reprennent uniquement les offres communiquées. Aucun plat ni tarif n'a été inventé. Ajouter les références du menu officiel dans les rubriques avant publication de la carte détaillée.",
+  "categories": [
+    {
+      "id": "petit-dejeuner",
+      "name_fr": "Petits-déjeuners",
+      "name_en": "Breakfast",
+      "description_fr": "Commencez la journée autour d'un petit-déjeuner, dans un cadre accueillant aux Deux-Plateaux Vallon.",
+      "description_en": "Start the day with breakfast in a welcoming setting in Deux-Plateaux Vallon.",
+      "icon": "☼",
+      "items": []
+    },
+    {
+      "id": "oriental",
+      "name_fr": "Saveurs orientales",
+      "name_en": "Oriental flavours",
+      "description_fr": "Les inspirations et traditions de la cuisine orientale, à découvrir dans la carte du restaurant.",
+      "description_en": "Discover the inspirations and traditions of oriental cuisine on the restaurant's menu.",
+      "icon": "✳",
+      "items": []
+    },
+    {
+      "id": "mexicain",
+      "name_fr": "Saveurs mexicaines",
+      "name_en": "Mexican flavours",
+      "description_fr": "Une cuisine aux saveurs mexicaines pour varier les plaisirs et partager de bons moments.",
+      "description_en": "Mexican-inspired flavours to add variety and bring people together.",
+      "icon": "✺",
+      "items": []
+    },
+    {
+      "id": "a-partager",
+      "name_fr": "À partager & à volonté",
+      "name_en": "Sharing & all-you-can-eat",
+      "description_fr": "Petites assiettes à partager et formule à volonté pour les repas conviviaux.",
+      "description_en": "Small sharing plates and an all-you-can-eat option for convivial meals.",
+      "icon": "◉",
+      "items": []
+    },
+    {
+      "id": "enfant",
+      "name_fr": "Menu enfant",
+      "name_en": "Kids' menu",
+      "description_fr": "Une formule pensée pour accueillir aussi les plus jeunes à table.",
+      "description_en": "A menu option designed to welcome younger guests at the table.",
+      "icon": "✿",
+      "items": []
+    },
+    {
+      "id": "boissons-desserts",
+      "name_fr": "Boissons & desserts",
+      "name_en": "Drinks & desserts",
+      "description_fr": "Bières, vins, cocktails, boissons sans alcool, cafés, thés et desserts.",
+      "description_en": "Beers, wines, cocktails, non-alcoholic drinks, coffee, tea and desserts.",
+      "icon": "◌",
+      "items": []
+    }
+  ]
+}
