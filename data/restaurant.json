@@ -1,0 +1,133 @@
+{
+  "name": "Restaurant L'Arc-en-ciel",
+  "aliases": [
+    "Arc-en-ciel"
+  ],
+  "slogan": "Restaurant Arc-en-ciel – Spécialité Orientale et Mexicaine… La Qualité à votre service",
+  "address": {
+    "plus_code": "9286+45J",
+    "street": "Rue des Jardins",
+    "neighborhood": "Deux-Plateaux Vallon",
+    "district": "Cocody",
+    "city": "Abidjan",
+    "country": "Côte d'Ivoire",
+    "landmarks": [
+      "À proximité de la station Oilybia",
+      "À côté du restaurant L'Automatic"
+    ]
+  },
+  "contact": {
+    "mobile": {
+      "local": "01 40 49 04 90",
+      "international_as_provided": [
+        "+225 01 40 49 04 90",
+        "+225 40 49 04 90"
+      ]
+    },
+    "landline": {
+      "local": "22 41 49 41",
+      "international_as_provided": "+225 27 22 41 49 41"
+    },
+    "messenger_display_name": "Restaurant L'Arc-en-ciel"
+  },
+  "opening_hours": {
+    "sunday": {
+      "open": "07:30",
+      "close": "00:00",
+      "close_next_day": true
+    },
+    "monday": {
+      "open": "07:30",
+      "close": "00:00",
+      "close_next_day": true
+    },
+    "tuesday": {
+      "open": "07:30",
+      "close": "00:00",
+      "close_next_day": true
+    },
+    "wednesday": {
+      "open": "07:30",
+      "close": "00:00",
+      "close_next_day": true
+    },
+    "thursday": {
+      "open": "07:30",
+      "close": "00:00",
+      "close_next_day": true
+    },
+    "friday": {
+      "open": "07:30",
+      "close": "02:30",
+      "close_next_day": true
+    },
+    "saturday": {
+      "open": "07:30",
+      "close": "02:30",
+      "close_next_day": true
+    },
+    "timezone": "Africa/Abidjan"
+  },
+  "cuisine": [
+    "Orientale",
+    "Mexicaine",
+    "Restauration variée"
+  ],
+  "meal_services": [
+    "Petit-déjeuner",
+    "Déjeuner",
+    "Dîner",
+    "Encas",
+    "Restauration tardive"
+  ],
+  "offerings": {
+    "shared_small_plates": true,
+    "all_you_can_eat": true,
+    "kids_menu": true,
+    "dietary_options": [
+      "Halal",
+      "Végétariennes",
+      "Végétaliennes"
+    ]
+  },
+  "drinks_and_desserts": [
+    "Bières",
+    "Vins",
+    "Cocktails",
+    "Alcools forts",
+    "Cafés",
+    "Thés",
+    "Desserts"
+  ],
+  "services": {
+    "dine_in": true,
+    "terrace": true,
+    "table_service": true,
+    "takeaway": true,
+    "delivery": true,
+    "reservations_accepted": true
+  },
+  "payments": {
+    "bank_cards": [
+      "Débit",
+      "Crédit"
+    ],
+    "contactless_nfc": true
+  },
+  "google_reviews": {
+    "rating": 3.7,
+    "best_rating": 5,
+    "review_count": 512,
+    "source": "Google",
+    "supplied_by_user": true
+  },
+  "status_snapshot": {
+    "status": "open",
+    "note": "Ouvert au moment de la transmission ; fermeture annoncée dans moins d'une heure. Information ponctuelle, non permanente.",
+    "supplied_by_user": true
+  },
+  "metadata": {
+    "profile_updated": "2026-12-27",
+    "source_note": "Informations transmises pour la fiche du restaurant ; non vérifiées indépendamment."
+  }
+}
