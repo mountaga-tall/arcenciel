@@ -1,68 +1,43 @@
-# Restaurant L'Arc-en-ciel
+# Restaurant L'Arc-en-ciel — Site menu
 
-> **Restaurant Arc-en-ciel – Spécialité Orientale et Mexicaine… La Qualité à votre service**
+Site web statique et responsive pour le Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Cocody, Abidjan.
 
-Fiche de référence du restaurant situé aux Deux-Plateaux Vallon, Cocody, Abidjan.
+## Fonctionnalités
 
-## Coordonnées
+- Menu par rubriques avec filtres et recherche.
+- Français / English.
+- Mode clair / sombre.
+- Interface responsive pour téléphone, tablette et ordinateur.
+- PWA installable avec cache hors ligne des fichiers essentiels.
+- Coordonnées, horaires, accès Google Maps et appels directs.
+- Publication automatique avec GitHub Actions sur la branche unique `main`.
 
-- **Nom :** Restaurant L'Arc-en-ciel (Arc-en-ciel)
-- **Adresse :** 9286+45J, Rue des Jardins, Deux-Plateaux Vallon, Cocody, Abidjan, Côte d'Ivoire
-- **Repères :** à proximité de la station Oilybia et à côté du restaurant L'Automatic.
-- **Téléphone mobile :** 01 40 49 04 90
-  - Format international communiqué : +225 01 40 49 04 90
-  - Autre format communiqué : +225 40 49 04 90
-- **Téléphone fixe :** 22 41 49 41
-  - Format international communiqué : +225 27 22 41 49 41
-- **Messenger :** Restaurant L'Arc-en-ciel
+## Démarrer en local
 
-## Horaires d'ouverture
+Aucun outil de compilation n'est nécessaire :
 
-| Jours | Horaires |
-| --- | --- |
-| Dimanche à jeudi | 07 h 30 – 00 h 00 |
-| Vendredi et samedi | 07 h 30 – 02 h 30 (le lendemain) |
+```bash
+python -m http.server 8080
+```
 
-Les horaires sont ceux transmis pour cette fiche. Il est préférable de confirmer directement auprès du restaurant en cas de visite tardive ou de jour férié.
+Ouvrir ensuite http://localhost:8080.
 
-## Cuisine et restauration
+## Mettre à jour la carte
 
-- Spécialités orientales et mexicaines.
-- Petit-déjeuner, déjeuner, dîner, encas et restauration tardive.
-- Petites assiettes à partager.
-- Formule à volonté (*all you can eat*).
-- Menu enfant.
-- Options halal, végétariennes et végétaliennes.
+Modifier `data/menu.json`. Les rubriques reprennent uniquement les offres transmises par le restaurant. Ajouter les plats, descriptions, prix en FCFA et photos vérifiés dans le tableau `items` de chaque catégorie.
 
-## Boissons et desserts
+**Important :** aucun plat ni tarif n'a été inventé. La carte détaillée reste en attente du menu officiel.
 
-- Bières, vins, cocktails et alcools forts.
-- Cafés et thés.
-- Desserts.
+## Identité visuelle
 
-## Services et paiements
+Les couleurs sont centralisées en début de `styles.css`. Le monogramme et l'icône actuels sont provisoires : le logo original et sa charte doivent être intégrés pour finaliser fidèlement les couleurs, formes et choix typographiques.
 
-- Restauration sur place, terrasse et service à table.
-- Vente à emporter.
-- Livraison.
-- Réservations acceptées.
-- Paiement par carte bancaire (débit/crédit) et sans contact (NFC).
+## Déploiement
 
-## Avis clients
+Le workflow `.github/workflows/pages.yml` publie le site à chaque push sur `main`. Dans les paramètres GitHub du dépôt, choisir **Settings → Pages → Build and deployment → Source: GitHub Actions** si cette source n'est pas déjà sélectionnée.
 
-- **Note communiquée :** 3,7/5 sur Google.
-- **Nombre d'avis communiqué :** 512.
+URL GitHub Pages attendue, sans domaine personnalisé :
 
-La note et le nombre d'avis sont des informations fournies pour cette fiche et peuvent évoluer.
+https://mountaga-tall.github.io/arcenciel/
 
-## Statut ponctuel communiqué
-
-Le restaurant était indiqué **ouvert**, avec une fermeture annoncée dans moins d'une heure, au moment de la transmission de ces informations. Ce statut est ponctuel et ne remplace pas les horaires réguliers.
-
-## Données structurées
-
-La fiche complète au format JSON se trouve dans [`data/restaurant.json`](data/restaurant.json). Elle peut servir de source de données pour un site web, une application ou une fiche numérique.
-
----
-
-*Dernière mise à jour de cette fiche : 27 décembre 2026. Informations compilées à partir des éléments transmis ; elles n'ont pas toutes fait l'objet d'une vérification indépendante.*
+Aucun service Vercel n'est utilisé.
