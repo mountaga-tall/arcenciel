@@ -348,3 +348,5 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
   .reveal{opacity:1;transform:none}
 }
 @keyframes cart-slide-up{from{transform:translateY(45px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.footer-social{display:inline-flex;align-items:center;gap:8px;color:#ddd;font-size:.68rem;font-weight:600;transition:color .2s,transform .2s}.footer-social:hover{color:#fff;transform:translateY(-2px)}.footer-social svg{width:22px;height:22px}.footer-social b{font-size:.78rem;color:#aaa}.social-button{gap:9px}
+@media(max-width:760px){.footer-social{justify-self:start;grid-column:1/-1}.site-footer>span{grid-column:2;grid-row:3}}

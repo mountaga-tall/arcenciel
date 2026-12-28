@@ -9,7 +9,7 @@ Site statique responsive du Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Coco
 - `app.js` : navigation, recherche, filtres, panier et commande WhatsApp.
 - `data/restaurant-menu.json` : 21 catégories et 148 articles restaurant.
 - `data/lounge-menu.json` : 12 catégories et 79 références cave, bar lounge, cafétéria et shisha.
-- `data/restaurant.json` : coordonnées, horaires et informations de l'établissement.
+- `data/restaurant.json` : coordonnées, horaires, informations et liens sociaux officiels de l'établissement.
 - `assets/` : logo et favicon vectoriel.
 - `manifest.webmanifest` et `sw.js` : installation PWA et fonctionnement hors ligne.
 - `tests/` : tests d'intégrité HTML, CSS, JavaScript, catalogue et PWA.
