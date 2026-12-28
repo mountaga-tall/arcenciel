@@ -1,11 +1,10 @@
-const CACHE_NAME = "arc-en-ciel-refined-20261228";
+const CACHE_NAME = "arc-en-ciel-clean-20261228";
 const CACHE_PREFIX = "arc-en-ciel-";
 const CORE_ASSETS = [
   "./", "./index.html", "./404.html", "./styles.css", "./app.js",
   "./manifest.webmanifest", "./assets/icon.svg", "./assets/logo-mark.webp",
   "./data/restaurant.json", "./data/menu.json"
 ];
-
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -13,7 +12,6 @@ self.addEventListener("install", event => {
       .then(() => self.skipWaiting())
   );
 });
-
 self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys()
@@ -24,13 +22,11 @@ self.addEventListener("activate", event => {
       .then(() => self.clients.claim())
   );
 });
-
 self.addEventListener("fetch", event => {
   const request = event.request;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-
   event.respondWith(
     fetch(request, { cache: "no-cache" })
       .then(response => {

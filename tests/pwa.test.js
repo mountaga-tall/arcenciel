@@ -6,7 +6,6 @@ const root = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.webmanifest'), 'utf8'));
 const worker = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-
 test('PWA manifest has expected settings and local icons', () => {
   assert.equal(manifest.lang, 'fr');
   assert.equal(manifest.display, 'standalone');
@@ -17,7 +16,6 @@ test('PWA manifest has expected settings and local icons', () => {
     assert.ok(fs.existsSync(file), 'Missing PWA icon: ' + icon.src);
   }
 });
-
 test('service-worker precache entries all exist', () => {
   const match = worker.match(/const CORE_ASSETS = \[([\s\S]*?)\];/);
   assert.ok(match, 'CORE_ASSETS list missing');
@@ -27,11 +25,11 @@ test('service-worker precache entries all exist', () => {
     const file = path.resolve(root, asset.replace(/^\.\//, ''));
     assert.ok(fs.existsSync(file), 'Missing precache asset: ' + asset);
   }
-  assert.match(worker, /arc-en-ciel-refined-20261228/);
+  assert.match(worker, /arc-en-ciel-clean-20261228/);
 });
-
 test('homepage links manifest, SVG favicon and deferred app script', () => {
   assert.match(html, /rel=["']manifest["'][^>]+manifest\.webmanifest/);
   assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg/);
-  assert.match(html, /app\.js\?v=20261228-refined["'][^>]*defer/);
+  assert.equal([...html.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1);
+  assert.match(html, /app\.js\?v=20261228-clean["'][^>]*defer/);
 });
