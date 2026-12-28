@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mountaga-tall.github.io/arcenciel/sitemap.xml
+Sitemap: https://larcenciel.ci/sitemap.xml
