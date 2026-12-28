@@ -1,43 +1,22 @@
-# Restaurant L'Arc-en-ciel — Site menu
+# Restaurant L'Arc-en-ciel — Menu numérique
 
-Site web statique et responsive pour le Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Cocody, Abidjan.
+Site statique responsive du Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Cocody, Abidjan.
 
-## Fonctionnalités
+## Contenu
+- Carte restaurant complète : 21 rubriques, 141 articles.
+- Cave, spiritueux, bar lounge, cafétéria et shisha : 9 rubriques, 79 articles.
+- Recherche, filtres par catégorie, tarifs FCFA et formats (pizzas, verre/bouteille, etc.).
+- Identité graphique inspirée du logo fourni : arc-en-ciel, noir et blanc.
+- Mode clair/sombre, navigation mobile et PWA installable.
+- Une seule branche main et workflow de publication GitHub Pages.
 
-- Menu par rubriques avec filtres et recherche.
-- Français / English.
-- Mode clair / sombre.
-- Interface responsive pour téléphone, tablette et ordinateur.
-- PWA installable avec cache hors ligne des fichiers essentiels.
-- Coordonnées, horaires, accès Google Maps et appels directs.
-- Publication automatique avec GitHub Actions sur la branche unique `main`.
+## Modifier la carte
+Les données sont séparées dans data/restaurant-menu.json et data/lounge-menu.json. Chaque fichier contient des rubriques et des articles. Un article conserve son nom, sa description, ses différents tarifs et les notes éventuelles. Les références sans prix affiché restent sans prix.
 
-## Démarrer en local
+Les prix marqués comme corrigés dans le document source ont été repris avec la valeur corrigée. L'eau minérale 0,5 L est retranscrite à 500 FCFA, avec une note dans les données car la carte source portait la mention « 5.00 ».
 
-Aucun outil de compilation n'est nécessaire :
+## Développement local
+Aucun build n'est requis : lancer python -m http.server 8080 puis ouvrir http://localhost:8080.
 
-```bash
-python -m http.server 8080
-```
-
-Ouvrir ensuite http://localhost:8080.
-
-## Mettre à jour la carte
-
-Modifier `data/menu.json`. Les rubriques reprennent uniquement les offres transmises par le restaurant. Ajouter les plats, descriptions, prix en FCFA et photos vérifiés dans le tableau `items` de chaque catégorie.
-
-**Important :** aucun plat ni tarif n'a été inventé. La carte détaillée reste en attente du menu officiel.
-
-## Identité visuelle
-
-Les couleurs sont centralisées en début de `styles.css`. Le monogramme et l'icône actuels sont provisoires : le logo original et sa charte doivent être intégrés pour finaliser fidèlement les couleurs, formes et choix typographiques.
-
-## Déploiement
-
-Le workflow `.github/workflows/pages.yml` publie le site à chaque push sur `main`. Dans les paramètres GitHub du dépôt, choisir **Settings → Pages → Build and deployment → Source: GitHub Actions** si cette source n'est pas déjà sélectionnée.
-
-URL GitHub Pages attendue, sans domaine personnalisé :
-
-https://mountaga-tall.github.io/arcenciel/
-
-Aucun service Vercel n'est utilisé.
+## Publication
+GitHub Actions vérifie les fichiers et publie le dossier racine via GitHub Pages. Dans Settings → Pages, sélectionner GitHub Actions comme source de déploiement. URL prévue : https://mountaga-tall.github.io/arcenciel/.

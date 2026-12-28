@@ -1,19 +1,12 @@
 {
-  "name": "Restaurant L'Arc-en-ciel — Abidjan",
+  "name": "Restaurant L'Arc-en-ciel — Menu & Bar Lounge",
   "short_name": "Arc-en-ciel",
-  "description": "Menu et informations du Restaurant L'Arc-en-ciel à Deux-Plateaux Vallon, Abidjan.",
+  "description": "Carte restaurant, boissons et bar lounge à Deux-Plateaux Vallon, Abidjan.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f1e8",
-  "theme_color": "#18251f",
-  "icons": [
-    {
-      "src": "./assets/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
+  "background_color": "#ffffff",
+  "theme_color": "#080808",
+  "icons": [{"src":"./assets/logo-mark.webp","sizes":"360x360","type":"image/webp","purpose":"any maskable"}]
 }
