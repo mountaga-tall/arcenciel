@@ -31,5 +31,5 @@ test('homepage links manifest, SVG favicon and deferred app script', () => {
   assert.match(html, /rel=["']manifest["'][^>]+manifest\.webmanifest/);
   assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg/);
   assert.equal([...html.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1);
-  assert.match(html, /app\.js\?v=20261228-clean["'][^>]*defer/);
+  assert.match(html, /app\.js\?v=20261228-hero-fit["'][^>]*defer/);
 });

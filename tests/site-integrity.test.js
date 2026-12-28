@@ -55,8 +55,8 @@ test('HTML IDs are unique and header logo, favicon and hamburger exist', () => {
   assert.match(source, /id=["']menu-toggle["'][\s\S]*?<span><\/span><span><\/span><span><\/span>/);
   assert.equal([...source.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1, "app.js must only be loaded once");
   assert.match(source, /<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*defer/);
-  assert.match(source, /app\.js\?v=20261228-clean/);
-  assert.match(source, /styles\.css\?v=20261228-clean/);
+  assert.match(source, /app\.js\?v=20261228-hero-fit/);
+  assert.match(source, /styles\.css\?v=20261228-hero-fit/);
 });
 test('application source files do not contain empty code lines', () => {
   const files = [

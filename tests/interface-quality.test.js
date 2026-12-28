@@ -55,3 +55,11 @@ test('logo has no white backing or white frame and WhatsApp shows a rainbow halo
   assert.match(css, /body\.has-scrolled \.whatsapp-float:before\{opacity:1/);
   assert.match(css, /@keyframes whatsapp-rainbow-ring/);
 });
+test('hero promise badge stays attached to the emblem and inside the responsive visual area', () => {
+  const stageStart = html.indexOf('<div class="logo-stage"');
+  const stageEnd = html.indexOf('</div>\n        <div class="hero-brand-caption">', stageStart);
+  assert.ok(stageStart >= 0 && stageEnd > stageStart, 'Logo stage markup missing');
+  assert.match(html.slice(stageStart, stageEnd), /class="hero-stamp"/);
+  assert.match(css, /\.logo-stage \.hero-stamp\{[^}]*right:-12px[^}]*aspect-ratio:1/);
+  assert.match(css, /@media\(max-width:760px\)\{[\s\S]*?\.hero-visual\{position:relative;inset:auto;display:flex;width:100%;max-width:420px/);
+});
