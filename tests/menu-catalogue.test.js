@@ -8,14 +8,19 @@ const category = id => menu.categories.find(item => item[0] === id);
 const product = (id, name) => category(id)?.[2].find(item => item[0] === name);
 const prices = (id, name) => product(id, name)?.[2].map(price => price[1]);
 test('catalogue remains unified, categorized and free of duplicate category IDs', () => {
-  assert.equal(menu.categories.length, 33);
-  assert.equal(count(), 258);
-  assert.equal(new Set(menu.categories.map(item => item[0])).size, 33);
+  assert.equal(menu.categories.length, 31);
+  assert.equal(count(), 220);
+  assert.equal(new Set(menu.categories.map(item => item[0])).size, 31);
   assert.ok(category('petit-dejeuner'));
   assert.ok(category('pizzas'));
   assert.ok(category('lounge-shisha'));
   assert.ok(category('lounge-vins'));
 });
+test('all product names are unique across the unified catalogue', () => {
+  const names = menu.categories.flatMap(group => group[2].map(item => item[0].normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()));
+  assert.equal(new Set(names).size, names.length);
+});
+
 test('all products have names, descriptions and valid positive prices when priced', () => {
   for (const group of menu.categories) {
     const names = group[2].map(item => item[0]);
