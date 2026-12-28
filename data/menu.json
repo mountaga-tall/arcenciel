@@ -1028,19 +1028,6 @@
           ""
         ],
         [
-          "Plat cotelette",
-          "3 côtelettes de viande de mouton, homos, assiette de légumes, portion de frite",
-          [
-            [
-              "",
-              10000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
           "Plat filet de mouton",
           "3 pièces de filet de viande de mouton, homos, assiette de légumes, portion de frite",
           [
@@ -1438,19 +1425,6 @@
             [
               "",
               8000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Plat mixte de 3 choix",
-          "Viande, poulet, merguez, saucisse, cervelle, gésier, foie, rosto, etc.",
-          [
-            [
-              "",
-              7000
             ]
           ],
           "",
@@ -1914,11 +1888,11 @@
     ],
     [
       "boissons-chaudes",
-      "Boissons chaudes",
+      "Boissons chaudes & Cafétéria",
       [
         [
-          "Café expresso",
-          "",
+          "Café expresso / Nespresso",
+          "Tasse",
           [
             [
               "Tasse",
@@ -1930,8 +1904,8 @@
           ""
         ],
         [
-          "Café latte",
-          "",
+          "Café latte / Cappuccino / Chocolats chauds",
+          "Tasse",
           [
             [
               "Tasse",
@@ -1943,77 +1917,12 @@
           ""
         ],
         [
-          "Café latte caramel",
-          "",
+          "Café latte caramel / chocolat",
+          "Tasse",
           [
             [
               "Tasse",
               2500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Café latte chocolat",
-          "",
-          [
-            [
-              "Tasse",
-              2500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Cappuccino",
-          "",
-          [
-            [
-              "Tasse",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Tasse de thé",
-          "",
-          [
-            [
-              "Tasse",
-              1500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Moyen thé",
-          "",
-          [
-            [
-              "Moyen",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Grand thé",
-          "",
-          [
-            [
-              "Grand",
-              3000
             ]
           ],
           "",
@@ -2022,7 +1931,7 @@
         ],
         [
           "Café libanais",
-          "",
+          "Petit / Grand",
           [
             [
               "Petit",
@@ -2039,7 +1948,7 @@
         ],
         [
           "Thé libanais",
-          "",
+          "Petit / Grand",
           [
             [
               "Petit",
@@ -2056,7 +1965,7 @@
         ],
         [
           "Thé au choix",
-          "",
+          "Tasse / Moyen / Grand",
           [
             [
               "Tasse",
@@ -2173,8 +2082,8 @@
           ""
         ],
         [
-          "Redbull",
-          "",
+          "Red Bull",
+          "Energy drink",
           [
             [
               "Restaurant",
@@ -2229,12 +2138,25 @@
           ""
         ],
         [
-          "Bières bouteille — sélection",
-          "Heineken, Beaufort, Guinness, Castel, Desperados, Budweiser et Corona (selon référence : 1 500 à 2 000 FCFA)",
+          "Bières bouteille — sélection à 1 500 FCFA",
+          "Heineken, Beaufort, Guinness, Castel et Desperados",
           [
             [
               "Bouteille",
               1500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Bières bouteille — sélection à 2 000 FCFA",
+          "Budweiser et Corona",
+          [
+            [
+              "Bouteille",
+              2000
             ]
           ],
           "",
@@ -3052,315 +2974,6 @@
       ]
     ],
     [
-      "lounge-boissons-lounge",
-      "Boissons · Cave & Lounge",
-      [
-        [
-          "Soft drink (Coca, Sprite, Fanta, Orangina, Malta)",
-          "",
-          [
-            [
-              "",
-              1000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Red Bull",
-          "Energy drink",
-          [
-            [
-              "Sans accompagnement",
-              2000
-            ],
-            [
-              "Avec frites",
-              2500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Cody's",
-          "Energy drink",
-          [
-            [
-              "",
-              1500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Bières (Heineken, Beaufort, Guinness, Dopel, Castel, Flag, Desperados, Budweiser, Corona)",
-          "",
-          [
-            [
-              "Sans accompagnement",
-              1500
-            ],
-            [
-              "Avec frites",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Schweppes Tonic",
-          "Eau",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Perrier",
-          "Eau",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "San Pellegrino 1L",
-          "Eau",
-          [
-            [
-              "",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Minérale 1L",
-          "Eau",
-          [
-            [
-              "",
-              1000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Minérale 50 cL",
-          "Eau",
-          [
-            [
-              "",
-              500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Eau minérale 0,5 L",
-          "Bouteille",
-          [
-            [
-              "",
-              500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Eau minérale 1,5 L / 1 L",
-          "Bouteille",
-          [
-            [
-              "",
-              1000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Bières grandes",
-          "Heineken, Beaufort, Guinness, Castel, Ivoire Bleu, Ivoire Black, Chill, Desperados, Budweiser, Corona",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ]
-      ]
-    ],
-    [
-      "lounge-cafeteria",
-      "Cafétéria",
-      [
-        [
-          "Espresso",
-          "",
-          [
-            [
-              "",
-              1500
-            ]
-          ],
-          "",
-          true,
-          ""
-        ],
-        [
-          "Nespresso",
-          "",
-          [
-            [
-              "",
-              1500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Cappuccino",
-          "",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Chocolats chauds",
-          "",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Café libanais",
-          "",
-          [
-            [
-              "Petit",
-              2000
-            ],
-            [
-              "Grand",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Thé libanais",
-          "",
-          [
-            [
-              "Petit",
-              2000
-            ],
-            [
-              "Grand",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Thé au choix",
-          "",
-          [
-            [
-              "Sans accompagnement",
-              1500
-            ],
-            [
-              "Avec frites",
-              2000
-            ],
-            [
-              "Avec frites",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Café latte / Cappuccino / Chocolats chauds",
-          "Tasse",
-          [
-            [
-              "",
-              2000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Café latte caramel / chocolat",
-          "Tasse",
-          [
-            [
-              "",
-              2500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ]
-      ]
-    ],
-    [
       "lounge-shisha",
       "Shisha",
       [
@@ -3679,55 +3292,8 @@
     ],
     [
       "lounge-jus-shooters",
-      "Jus naturels & Shooters",
+      "Shooters",
       [
-        [
-          "Jus naturel",
-          "Orange, Passion, Ananas, Mangue, Pomme, Carotte, Limonade",
-          [
-            [
-              "",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Shooters — sélection gauche",
-          "Tequila, Rhum, Tabasco, Jägermeister, Chiwawa, Cucaracha, Kiss Cool, B-52, Kamikaze, Blow Job, Bazooka, Bombay",
-          [
-            [
-              "1 à 2",
-              2000
-            ],
-            [
-              "3",
-              5000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Shooters — sélection droite",
-          "Fraise, Framboise, Grenadine, Pêche, Passion, Citron, Pomme, Caramel, Bubble Gum",
-          [
-            [
-              "6",
-              5000
-            ],
-            [
-              "12",
-              10000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
         [
           "Shooters classiques",
           "Tequila, Rhum, Tabasco, Jägermeister, Chiwawa, Cucaracha, Kiss Cool, B-52, Kamikaze, Blow Job, Bazooka, Bombay",
@@ -3756,126 +3322,6 @@
             [
               "12",
               10000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Jus naturels — carte resto",
-          "Orange, ananas, mangue, pamplemousse",
-          [
-            [
-              "",
-              3000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Jus naturels — menu bar",
-          "Orange, ananas, mangue, pamplemousse",
-          [
-            [
-              "",
-              3500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Limonade — carte resto",
-          "Passion, menthe, pomme, carotte",
-          [
-            [
-              "",
-              3500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Limonade — menu bar",
-          "Passion, menthe, pomme, carotte",
-          [
-            [
-              "",
-              4000
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Cocktail de jus de fruit",
-          "Jus frais mixés",
-          [
-            [
-              "Carte resto",
-              4000
-            ],
-            [
-              "Menu bar",
-              4500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Banane au lait et miel",
-          "Boisson fraîche",
-          [
-            [
-              "Carte resto",
-              4000
-            ],
-            [
-              "Menu bar",
-              4500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Jus de bissap",
-          "Jus naturel",
-          [
-            [
-              "Carte resto",
-              3000
-            ],
-            [
-              "Menu bar",
-              3500
-            ]
-          ],
-          "",
-          false,
-          ""
-        ],
-        [
-          "Jus de gingembre",
-          "Jus naturel",
-          [
-            [
-              "Carte resto",
-              3000
-            ],
-            [
-              "Menu bar",
-              3500
             ]
           ],
           "",
