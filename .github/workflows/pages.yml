@@ -27,10 +27,13 @@ jobs:
           test -s app.js
           test -s data/restaurant.json
           test -s data/menu.json
+          node --check app.js
           python -m json.tool data/restaurant.json >/dev/null
           python -m json.tool data/menu.json >/dev/null
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
