@@ -4,7 +4,7 @@ Site statique responsive du Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Coco
 
 ## Contenu
 - Carte restaurant complète : 21 rubriques, 141 articles.
-- Cave, spiritueux, bar lounge, cafétéria et shisha : 9 rubriques, 79 articles.
+- Cave, spiritueux, bar lounge, cafétéria et shisha : 12 rubriques, 79 articles (vodka, whisky, cognac et autres spiritueux en catégories distinctes).
 - Recherche, filtres par catégorie, tarifs FCFA et formats (pizzas, verre/bouteille, etc.).
 - Identité graphique inspirée du logo fourni : arc-en-ciel, noir et blanc.
 - Mode clair/sombre, navigation mobile et PWA installable.
@@ -21,7 +21,7 @@ Aucun build n'est requis : lancer python -m http.server 8080 puis ouvrir http://
 ## Publication
 GitHub Actions vérifie les fichiers et publie le dossier racine via GitHub Pages. Dans Settings → Pages, sélectionner GitHub Actions comme source de déploiement. URL prévue : https://mountaga-tall.github.io/arcenciel/.
 
-## Expérience menu & commande (v3)
+## Expérience menu & commande (v4 — catalogue complet)
 - Catégories visuellement regroupées avec compteur d'articles et filtres.
 - Cartes produits avec boutons d'ajout par format/prix.
 - Panier persistant dans le navigateur, quantités, suppression et total.
