@@ -21,8 +21,8 @@
   };
 
   const SECTION_NAMES = {
-    restaurant: "Carte Restaurant",
-    lounge: "Cave, Spiritueux, Bar Lounge, Cafétéria & Shisha"
+    restaurant: "Carte complète · Restaurant & Bar Lounge",
+    lounge: "Carte complète · Restaurant & Bar Lounge"
   };
 
   function formatPrice(amount) {
@@ -607,24 +607,10 @@
 
   async function loadMenus() {
     try {
-      const [restaurantResponse, loungeResponse] = await Promise.all([
-        fetch("./data/restaurant-menu.json", { cache: CONFIG.cacheMode }),
-        fetch("./data/lounge-menu.json", { cache: CONFIG.cacheMode })
-      ]);
-
-      if (!restaurantResponse.ok || !loungeResponse.ok) {
-        throw new Error("Impossible de charger les fichiers de menu.");
-      }
-
-      const [restaurant, lounge] = await Promise.all([
-        restaurantResponse.json(),
-        loungeResponse.json()
-      ]);
-
-      state.menu = {
-        restaurant: normaliseMenu(restaurant),
-        lounge: normaliseMenu(lounge)
-      };
+      const menuResponse = await fetch("./data/menu.json", { cache: CONFIG.cacheMode });
+      if (!menuResponse.ok) throw new Error("Impossible de charger la carte complète.");
+      const menu = await menuResponse.json();
+      state.menu = { restaurant: normaliseMenu(menu) };
 
       selectSection("restaurant");
       renderCart();

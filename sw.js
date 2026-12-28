@@ -1,9 +1,9 @@
-const CACHE_NAME = "arc-en-ciel-audit-20261228-1";
+const CACHE_NAME = "arc-en-ciel-unified-wow-20261228";
 const CACHE_PREFIX = "arc-en-ciel-";
 const CORE_ASSETS = [
   "./", "./index.html", "./404.html", "./styles.css", "./app.js",
   "./manifest.webmanifest", "./assets/icon.svg", "./assets/logo-mark.webp",
-  "./data/restaurant.json", "./data/restaurant-menu.json", "./data/lounge-menu.json"
+  "./data/restaurant.json", "./data/menu.json"
 ];
 
 self.addEventListener("install", event => {

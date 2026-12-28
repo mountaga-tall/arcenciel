@@ -1,5 +1,5 @@
 {
-  "title": "Carte Restaurant",
+  "title": "Carte complète — Restaurant, Cave & Bar Lounge",
   "categories": [
     [
       "petit-dejeuner",
@@ -2211,6 +2211,1140 @@
             [
               "",
               3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-vins",
+      "Vins",
+      [
+        [
+          "Baron d'Arignac",
+          "",
+          [
+            [
+              "",
+              15000
+            ]
+          ],
+          "",
+          true,
+          ""
+        ],
+        [
+          "Listel",
+          "",
+          [
+            [
+              "",
+              15000
+            ]
+          ],
+          "",
+          true,
+          "Prix corrigé : 15 000 FCFA (15 900 FCFA était noté sur la carte)."
+        ],
+        [
+          "Ch. Rousseaux",
+          "",
+          [
+            [
+              "",
+              15000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Calvet Réserve",
+          "",
+          [
+            [
+              "",
+              18000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Mouton Cadet",
+          "",
+          [
+            [
+              "",
+              20000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Château Ferrande",
+          "",
+          [
+            [
+              "",
+              30000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Pirlant Demi-Sec",
+          "",
+          [
+            [
+              "",
+              20000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "JP Chenet Ice",
+          "",
+          [
+            [
+              "",
+              15000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Valentino",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "San Simon",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Chamberi",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Bleu de Mer",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Gris",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Souledre",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Calvet Ice",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Baron Brut ou Demi-Sec",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ],
+        [
+          "Croix d'Amour",
+          "",
+          [],
+          "",
+          false,
+          "Référence sans prix affiché sur la carte."
+        ]
+      ]
+    ],
+    [
+      "lounge-champagnes",
+      "Champagnes",
+      [
+        [
+          "Veuve Clicquot",
+          "",
+          [
+            [
+              "",
+              65000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Moët & Chandon",
+          "",
+          [
+            [
+              "",
+              55000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Laurent-Perrier",
+          "",
+          [
+            [
+              "",
+              50000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Nicolas Feuillatte",
+          "",
+          [
+            [
+              "",
+              45000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-vodka",
+      "Vodka",
+      [
+        [
+          "Belvedere",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              60000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Vodka Absolut",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              40000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-whisky",
+      "Whisky",
+      [
+        [
+          "Red Label",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              50000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Black Label",
+          "",
+          [
+            [
+              "Verre (T)",
+              6000
+            ],
+            [
+              "Bouteille (B)",
+              60000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Double Black",
+          "",
+          [
+            [
+              "Verre (T)",
+              7000
+            ],
+            [
+              "Bouteille (B)",
+              70000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Chivas",
+          "",
+          [
+            [
+              "Verre (T)",
+              6000
+            ],
+            [
+              "Bouteille (B)",
+              60000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jack Daniel's",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              50000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Clan Campbell",
+          "",
+          [
+            [
+              "Verre (T)",
+              4000
+            ],
+            [
+              "Bouteille (B)",
+              30000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "J&B",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              50000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-cognac",
+      "Cognac",
+      [
+        [
+          "Hennessy",
+          "",
+          [
+            [
+              "Verre (T)",
+              7000
+            ],
+            [
+              "Bouteille (B)",
+              70000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-autres-spiritueux",
+      "Autres spiritueux & liqueurs",
+      [
+        [
+          "Bailey's",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              50000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Saint James",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              40000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Get 27",
+          "",
+          [
+            [
+              "Verre (T)",
+              5000
+            ],
+            [
+              "Bouteille (B)",
+              40000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Ricard",
+          "",
+          [
+            [
+              "Verre (T)",
+              4000
+            ],
+            [
+              "Bouteille (B)",
+              40000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Gordon",
+          "",
+          [
+            [
+              "Verre (T)",
+              4000
+            ],
+            [
+              "Bouteille (B)",
+              30000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Martini Blanc / Rouge",
+          "",
+          [
+            [
+              "Verre (T)",
+              4000
+            ],
+            [
+              "Bouteille (B)",
+              35000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-boissons-lounge",
+      "Boissons · Cave & Lounge",
+      [
+        [
+          "Soft drink (Coca, Sprite, Fanta, Orangina, Malta)",
+          "",
+          [
+            [
+              "",
+              1500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Red Bull",
+          "Energy drink",
+          [
+            [
+              "",
+              2500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Cody's",
+          "Energy drink",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Bières (Heineken, Beaufort, Guinness, Dopel, Castel, Flag, Desperados, Budweiser, Corona)",
+          "",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Schweppes Tonic",
+          "Eau",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Perrier",
+          "Eau",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "San Pellegrino 1L",
+          "Eau",
+          [
+            [
+              "",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Minérale 1L",
+          "Eau",
+          [
+            [
+              "",
+              1000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Minérale 50 cL",
+          "Eau",
+          [
+            [
+              "",
+              500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-cafeteria",
+      "Cafétéria",
+      [
+        [
+          "Espresso",
+          "",
+          [
+            [
+              "",
+              1500
+            ]
+          ],
+          "",
+          true,
+          ""
+        ],
+        [
+          "Nespresso",
+          "",
+          [
+            [
+              "",
+              1500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Cappuccino",
+          "",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Chocolats chauds",
+          "",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Café libanais",
+          "",
+          [
+            [
+              "Petit",
+              2000
+            ],
+            [
+              "Grand",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Thé libanais",
+          "",
+          [
+            [
+              "Petit",
+              2000
+            ],
+            [
+              "Grand",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Thé au choix",
+          "",
+          [
+            [
+              "",
+              2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-shisha",
+      "Shisha",
+      [
+        [
+          "Shisha — parfum au choix",
+          "Love 66, Hawaï, Mango Tango, Mi Amor, Lady Killer, Raisin Menthe, Pomme, Menthe, Raisin, Menthe Chocolat, Gum, Fresh, Blueberry, Passion",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-cocktails-sans-alcool",
+      "Cocktails sans alcool",
+      [
+        [
+          "Virgin Mojito",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Virgin Passionnée",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Piña Colada",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Bella Luna",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Fleur d'Amour",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Malinanas",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Nuage",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Roland Garros",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Bora Bora",
+          "",
+          [
+            [
+              "",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "CC Drink",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-cocktails-alcoolises",
+      "Cocktails alcoolisés",
+      [
+        [
+          "Mojito",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Despejito",
+          "",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Long Island",
+          "",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "El Matador",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Caipirinha",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Sex on the Beach",
+          "",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Blue Lagoon",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Margarita",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Tequila Sunrise",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "La Passionnée",
+          "",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Chocolatini",
+          "",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jäger Bomb",
+          "",
+          [
+            [
+              "",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ]
+      ]
+    ],
+    [
+      "lounge-jus-shooters",
+      "Jus naturels & Shooters",
+      [
+        [
+          "Jus naturel",
+          "Orange, Passion, Ananas, Mangue, Pomme, Carotte, Limonade",
+          [
+            [
+              "",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Shooters — sélection gauche",
+          "Tequila, Rhum, Tabasco, Jägermeister, Chiwawa, Cucaracha, Kiss Cool, B-52, Kamikaze, Blow Job, Bazooka, Bombay",
+          [
+            [
+              "1 à 2",
+              2000
+            ],
+            [
+              "3",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Shooters — sélection droite",
+          "Fraise, Framboise, Grenadine, Pêche, Passion, Citron, Pomme, Caramel, Bubble Gum",
+          [
+            [
+              "6",
+              5000
+            ],
+            [
+              "12",
+              10000
             ]
           ],
           "",
