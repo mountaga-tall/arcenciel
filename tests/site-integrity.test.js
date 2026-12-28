@@ -53,6 +53,6 @@ test('HTML IDs are unique and header logo, favicon and hamburger exist', () => {
   assert.match(source, /class=["']brand["'][\s\S]*?assets\/logo-mark\.webp/);
   assert.match(source, /class=["']hero-logo["'][\s\S]*?assets\/logo-mark\.webp/);
   assert.match(source, /id=["']menu-toggle["'][\s\S]*?<span><\/span><span><\/span><span><\/span>/);
-  assert.match(source, /app\.js\?v=20261228-audit/);
-  assert.match(source, /styles\.css\?v=20261228-audit/);
+  assert.match(source, /app\.js\?v=20261228-unified-wow/);
+  assert.match(source, /styles\.css\?v=20261228-unified-wow/);
 });
