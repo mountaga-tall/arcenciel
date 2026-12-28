@@ -7,7 +7,6 @@ const menu = JSON.parse(fs.readFileSync(path.join(root, 'data/menu.json'), 'utf8
 const count = data => data.categories.reduce((sum, category) => sum + category[2].length, 0);
 const category = id => menu.categories.find(item => item[0] === id);
 const product = (group, name) => group[2].find(item => item[0] === name);
-
 test('one unified catalogue preserves all restaurant and lounge references', () => {
   assert.equal(menu.categories.length, 33);
   assert.equal(count(menu), 227);
@@ -16,7 +15,6 @@ test('one unified catalogue preserves all restaurant and lounge references', () 
   assert.ok(category('lounge-vins'));
   assert.ok(category('lounge-vodka'));
 });
-
 test('all product names remain unique inside their categories and prices valid', () => {
   for (const group of menu.categories) {
     const names = group[2].map(item => item[0]);
@@ -30,14 +28,12 @@ test('all product names remain unique inside their categories and prices valid',
     }
   }
 });
-
 test('vodka, whisky and cognac retain their distinct categories and exact prices', () => {
   const vodka = category('lounge-vodka');
   assert.ok(vodka && category('lounge-whisky') && category('lounge-cognac'));
   assert.deepEqual(product(vodka, 'Belvedere')[2], [['Verre (T)', 5000], ['Bouteille (B)', 60000]]);
   assert.deepEqual(product(vodka, 'Vodka Absolut')[2], [['Verre (T)', 5000], ['Bouteille (B)', 40000]]);
 });
-
 test('fresh juice varieties retain individual names and supplied prices', () => {
   const juices = category('jus-naturels');
   const expected = {
@@ -48,7 +44,6 @@ test('fresh juice varieties retain individual names and supplied prices', () => 
   };
   for (const [name, amount] of Object.entries(expected)) assert.equal(product(juices, name)[2][0][1], amount, name);
 });
-
 test('wines without supplied prices remain unpriced', () => {
   const wines = category('lounge-vins');
   assert.deepEqual(wines[2].filter(item => item[2].length === 0).map(item => item[0]),
