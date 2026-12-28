@@ -5,7 +5,7 @@ Site statique responsive du Restaurant L'Arc-en-ciel, Deux-Plateaux Vallon, Coco
 ## Contenu
 - Carte restaurant complète : 21 rubriques, 141 articles.
 - Cave, spiritueux, bar lounge, cafétéria et shisha : 12 rubriques, 79 articles (vodka, whisky, cognac et autres spiritueux en catégories distinctes).
-- Recherche, filtres par catégorie, tarifs FCFA et formats (pizzas, verre/bouteille, etc.).
+- Recherche, filtres par catégorie (sélecteur déroulant sur mobile), tarifs FCFA et formats (pizzas, verre/bouteille, etc.).
 - Identité graphique inspirée du logo fourni : arc-en-ciel, noir et blanc.
 - Mode clair/sombre, navigation mobile et PWA installable.
 - Une seule branche main et workflow de publication GitHub Pages.
