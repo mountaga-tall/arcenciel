@@ -20,3 +20,11 @@ Aucun build n'est requis : lancer python -m http.server 8080 puis ouvrir http://
 
 ## Publication
 GitHub Actions vérifie les fichiers et publie le dossier racine via GitHub Pages. Dans Settings → Pages, sélectionner GitHub Actions comme source de déploiement. URL prévue : https://mountaga-tall.github.io/arcenciel/.
+
+## Expérience menu & commande (v3)
+- Catégories visuellement regroupées avec compteur d'articles et filtres.
+- Cartes produits avec boutons d'ajout par format/prix.
+- Panier persistant dans le navigateur, quantités, suppression et total.
+- Formulaire de commande (nom, téléphone, sur place / à emporter / livraison).
+- Génération du récapitulatif et transfert vers WhatsApp du restaurant (+225 01 40 49 04 90).
+- Bouton WhatsApp flottant, panier mobile flottant, navigation hamburger, animations discrètes et effets glassmorphism.

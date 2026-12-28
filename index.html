@@ -28,6 +28,7 @@
     </nav>
     <div class="header-actions">
       <button class="theme-toggle" type="button" aria-label="Activer le thème sombre" title="Changer de thème">◐</button>
+      <button class="cart-trigger" id="cart-open" type="button" aria-label="Ouvrir le panier">🛒 <span>Panier</span><b class="cart-count" id="cart-count">0</b></button>
       <a class="header-call" href="tel:+2250140490490">Appeler <span>↗</span></a>
       <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir la navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     </div>
@@ -105,6 +106,28 @@
     </section>
   </main>
   <footer class="site-footer"><a class="footer-brand" href="#top"><img src="./assets/logo-mark.webp" alt="" width="44" height="44"><span><strong>L'Arc-en-ciel</strong><small>RESTAURANT · CAFÉ · TERRASSE</small></span></a><p>La qualité à votre service.</p><span>© <span id="year"></span> L'Arc-en-ciel · Abidjan</span></footer>
+  <a class="whatsapp-float" href="https://wa.me/2250140490490?text=Bonjour%20Restaurant%20L%27Arc-en-ciel%2C%20je%20souhaite%20avoir%20des%20renseignements." target="_blank" rel="noopener noreferrer" aria-label="Contacter L'Arc-en-ciel sur WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 3.1 23.7L1.2 31l7.5-1.9A15.1 15.1 0 1 0 16 .8Zm0 27.4a12.2 12.2 0 0 1-6.2-1.7l-.5-.3-4.4 1.1 1.2-4.3-.3-.5A12.3 12.3 0 1 1 16 28.2Zm6.8-9.2c-.4-.2-2.2-1.1-2.5-1.2-.4-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-.1-2.3-.2-.6-.4-.6-.7-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.4 1.4.6 1.9.7.8.3 1.5.2 2 .1.6-.1 2.2-.9 2.5-1.7.3-.8.3-1.5.2-1.7-.1-.2-.3-.3-.7-.5Z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+  <button class="mobile-cart-float" id="mobile-cart-open" type="button" aria-label="Ouvrir le panier">🛒 <span>Mon panier</span><b class="cart-count">0</b></button>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-panel">
+      <div class="cart-header"><div><p class="section-kicker">VOTRE SÉLECTION</p><h2 id="cart-title">Mon panier <span>Arc-en-ciel</span></h2></div><button class="cart-close" id="cart-close" type="button" aria-label="Fermer le panier">×</button></div>
+      <div class="cart-items" id="cart-items"><p class="cart-empty">Votre panier est encore vide. Ajoutez vos envies depuis la carte.</p></div>
+      <div class="cart-bottom">
+        <div class="cart-total"><span>Total estimé</span><strong id="cart-total">0 FCFA</strong></div>
+        <form id="checkout-form" class="checkout-form">
+          <label>Votre nom<input id="customer-name" name="name" autocomplete="name" required placeholder="Nom et prénom"></label>
+          <label>Téléphone<input id="customer-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Votre numéro"></label>
+          <label>Mode de commande<select id="order-type" name="orderType"><option value="Sur place">Sur place</option><option value="À emporter">À emporter</option><option value="Livraison">Livraison</option></select></label>
+          <label id="delivery-address-wrap" hidden>Adresse de livraison<textarea id="delivery-address" rows="2" placeholder="Quartier, rue, repère…"></textarea></label>
+          <button class="checkout-button" type="submit" id="checkout-button" disabled>Commander sur WhatsApp <span>↗</span></button>
+          <p class="checkout-help">La commande sera envoyée au restaurant via WhatsApp. La disponibilité et la livraison seront confirmées par l'équipe.</p>
+        </form>
+      </div>
+    </div>
+  </dialog>
   <a class="back-to-top" href="#top" aria-label="Retour en haut">↑</a>
   <script src="./app.js" defer></script>
 </body>
