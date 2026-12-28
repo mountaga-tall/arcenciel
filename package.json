@@ -1,0 +1,11 @@
+{
+  "name": "arcenciel-menu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Menu numérique du Restaurant L'Arc-en-ciel à Abidjan.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check app.js && node --check sw.js && npm test"
+  },
+  "engines": {"node": ">=20"}
+}
