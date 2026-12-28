@@ -10,7 +10,7 @@ const prices = (id, name) => product(id, name)?.[2].map(price => price[1]);
 
 test('catalogue remains unified, categorized and free of duplicate category IDs', () => {
   assert.equal(menu.categories.length, 33);
-  assert.equal(count(), 250);
+  assert.equal(count(), 258);
   assert.equal(new Set(menu.categories.map(item => item[0])).size, 33);
   assert.ok(category('petit-dejeuner'));
   assert.ok(category('pizzas'));
@@ -40,6 +40,8 @@ test('corrected signature dishes and restaurant prices are present', () => {
   assert.deepEqual(prices('burgers', 'Burger à cheval'), [6000]);
   assert.deepEqual(prices('desserts', 'Salade de fruit'), [4000]);
   assert.deepEqual(prices('poulet', 'Steak de poulet à la crème'), [9000]);
+  assert.deepEqual(prices('poulet', 'Crispy'), [7500]);
+  assert.deepEqual(prices('poulet', 'Poulet rôti'), [7500, 9000]);
 });
 
 test('pizza sizes and price tiers remain consistent with the supplied menu', () => {
@@ -52,6 +54,12 @@ test('spirits preserve glass and bottle price distinctions', () => {
   assert.deepEqual(prices('lounge-vodka', 'Vodka Absolut'), [5000, 40000]);
   assert.deepEqual(prices('lounge-whisky', 'Double Black'), [7000, 70000]);
   assert.deepEqual(prices('lounge-cognac', 'Hennessy'), [7000, 70000]);
+});
+
+test('fresh juices distinguish restaurant and bar prices', () => {
+  assert.deepEqual(prices('jus-naturels', 'Orange'), [3000, 3500]);
+  assert.deepEqual(prices('jus-naturels', 'Cocktail de jus de fruit'), [4000, 4500]);
+  assert.deepEqual(prices('boissons-chaudes', 'Thé au choix'), [1500, 2000, 3000]);
 });
 
 test('wine references without a communicated price stay unpriced', () => {
