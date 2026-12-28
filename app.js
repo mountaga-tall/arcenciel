@@ -236,7 +236,7 @@
     } else {
       const unavailable = document.createElement("span");
       unavailable.className = "price-unavailable";
-      unavailable.textContent = "Prix non communiqué sur la carte";
+      unavailable.textContent = product.note || "Prix non communiqué sur la carte";
       priceList.append(unavailable);
     }
     card.append(top, title);
