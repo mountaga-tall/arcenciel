@@ -919,7 +919,7 @@
         ],
         [
           "Quesadillas à la viande ou au poulet",
-          "Viande ou poulet sautés à la grill, légumes, fromage, fourré dans le pain de tacos",
+          "Viande ou poulet sautés au grill, légumes, fromage, fourré dans le pain de tacos",
           [
             [
               "",
@@ -932,7 +932,7 @@
         ],
         [
           "Quesadillas cheese (végétarien)",
-          "Légumes sautés à la grill, fromage, fourré dans le pain de tacos",
+          "Légumes sautés au grill, fromage, fourré dans le pain de tacos",
           [
             [
               "",
@@ -1145,7 +1145,7 @@
       [
         [
           "Filet de poisson",
-          "Filet de poisson pané, salade choux, portion de frite",
+          "Filet de poisson pané, salade chou, portion de frite",
           [
             [
               "",
@@ -1158,7 +1158,7 @@
         ],
         [
           "Sosso braisé",
-          "Poisson sosso servi avec des légumes sautés, accompagnement au choix",
+          "Poisson sosso servi avec légumes sautés, accompagnement au choix",
           [
             [
               "",
@@ -1171,7 +1171,7 @@
         ],
         [
           "Sosso grillé",
-          "Poisson sosso servi avec des légumes sautés, accompagnement au choix",
+          "Poisson sosso servi avec légumes sautés, accompagnement au choix",
           [
             [
               "",
@@ -1229,7 +1229,7 @@
       [
         [
           "Crispy",
-          "6 pièces de blanc de poulet croustillant, salade choux, pâte à ail, portion de frite",
+          "6 pièces de blanc de poulet croustillant, salade chou, pâte à ail, portion de frite",
           [
             [
               "",
@@ -1242,7 +1242,7 @@
         ],
         [
           "Steak de poulet à la crème",
-          "Blanc de poulet à la grill, sauce crème aux champignons, accompagnement au choix",
+          "Blanc de poulet grillé, sauce crème aux champignons, accompagnement au choix",
           [
             [
               "",
@@ -1255,7 +1255,7 @@
         ],
         [
           "Poulet rôti",
-          "Poulet rôti en entier, assiette de légumes, pâte à ail, plat de frite, pain",
+          "Poulet rôti entier, assiette de légumes, pâte à ail, pain",
           [
             [
               "Sans accompagnement",
@@ -1272,7 +1272,7 @@
         ],
         [
           "Poulet braisé",
-          "Poulet braisé en entier, assiette de légumes, pâte à ail, plat de frite, pain",
+          "Poulet braisé entier, assiette de légumes, pâte à ail, pain",
           [
             [
               "Sans accompagnement",
@@ -1289,7 +1289,7 @@
         ],
         [
           "1/2 Poulet rôti",
-          "Poulet rôti, assiette de légumes, pâte à ail, plat de frite, pain",
+          "Poulet rôti, assiette de légumes, pâte à ail, pain",
           [
             [
               "Sans accompagnement",
@@ -1306,7 +1306,7 @@
         ],
         [
           "Poulet grillé",
-          "Poulet grillé en entier, assiette de légumes, pâte à ail, plat de frite, pain",
+          "Poulet grillé entier, assiette de légumes, pâte à ail, plat de frite, pain",
           [
             [
               "",
@@ -1319,7 +1319,7 @@
         ],
         [
           "Poulet aux légumes sautés",
-          "Poulet braisé entier sauté avec des légumes, pâte à ail, pain",
+          "Poulet braisé entier sauté avec légumes, pâte à ail, pain",
           [
             [
               "",
@@ -1358,7 +1358,7 @@
         ],
         [
           "1/2 Poulet braisé",
-          "Poulet braisé, assiette de légumes, pâte à ail, sans frite, pain",
+          "Poulet braisé, assiette de légumes, pâte à ail, pain",
           [
             [
               "Sans frites",
@@ -2345,7 +2345,7 @@
       [
         [
           "Baron d'Arignac",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2358,7 +2358,7 @@
         ],
         [
           "Listel",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2371,7 +2371,7 @@
         ],
         [
           "Ch. Rousseaux",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2384,7 +2384,7 @@
         ],
         [
           "Calvet Réserve",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2397,7 +2397,7 @@
         ],
         [
           "Mouton Cadet",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2410,7 +2410,7 @@
         ],
         [
           "Château Ferrande",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2423,7 +2423,7 @@
         ],
         [
           "Pirlant Demi-Sec",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2436,7 +2436,7 @@
         ],
         [
           "JP Chenet Ice",
-          "",
+          "Vin",
           [
             [
               "",
@@ -2527,7 +2527,7 @@
       [
         [
           "Veuve Clicquot",
-          "",
+          "Champagne",
           [
             [
               "",
@@ -2540,7 +2540,7 @@
         ],
         [
           "Moët & Chandon",
-          "",
+          "Champagne",
           [
             [
               "",
@@ -2553,7 +2553,7 @@
         ],
         [
           "Laurent-Perrier",
-          "",
+          "Champagne",
           [
             [
               "",
@@ -2566,7 +2566,7 @@
         ],
         [
           "Nicolas Feuillatte",
-          "",
+          "Champagne",
           [
             [
               "",
@@ -3209,7 +3209,7 @@
       [
         [
           "Virgin Mojito",
-          "",
+          "Menthe, San Pellegrino, sirop de canne, citron",
           [
             [
               "",
@@ -3222,7 +3222,7 @@
         ],
         [
           "Virgin Passionnée",
-          "",
+          "Menthe, jus de passion, citron",
           [
             [
               "",
@@ -3235,7 +3235,7 @@
         ],
         [
           "Piña Colada",
-          "",
+          "Lait de coco, jus d'ananas, sirop Caribbean",
           [
             [
               "",
@@ -3248,7 +3248,7 @@
         ],
         [
           "Bella Luna",
-          "",
+          "Jus mix orange, ananas, citron",
           [
             [
               "",
@@ -3261,7 +3261,7 @@
         ],
         [
           "Fleur d'Amour",
-          "",
+          "Jus d'orange, purple, Perrier, sirop de fraise",
           [
             [
               "",
@@ -3274,7 +3274,7 @@
         ],
         [
           "Malinanas",
-          "",
+          "Curaçao bleu, jus d'ananas",
           [
             [
               "",
@@ -3287,7 +3287,7 @@
         ],
         [
           "Nuage",
-          "",
+          "Crème fraîche, jus d'ananas",
           [
             [
               "",
@@ -3300,7 +3300,7 @@
         ],
         [
           "Roland Garros",
-          "",
+          "Jus mix fraise, framboise, ananas, citron",
           [
             [
               "",
@@ -3313,7 +3313,7 @@
         ],
         [
           "Bora Bora",
-          "",
+          "Jus mix passion, orange, ananas, grenadine",
           [
             [
               "",
@@ -3326,7 +3326,7 @@
         ],
         [
           "CC Drink",
-          "",
+          "Glace vanille, crème fraîche, fraise, ananas",
           [
             [
               "",
@@ -3345,7 +3345,7 @@
       [
         [
           "Mojito",
-          "",
+          "Rhum blanc, menthe, San Pellegrino",
           [
             [
               "",
@@ -3358,7 +3358,7 @@
         ],
         [
           "Despejito",
-          "",
+          "Rhum blanc, menthe, Desperados, citron",
           [
             [
               "",
@@ -3371,7 +3371,7 @@
         ],
         [
           "Long Island",
-          "",
+          "Gin, rhum blanc, vodka, tequila, coca, citron",
           [
             [
               "",
@@ -3384,7 +3384,7 @@
         ],
         [
           "El Matador",
-          "",
+          "Tequila, jus d'ananas, citron",
           [
             [
               "",
@@ -3397,7 +3397,7 @@
         ],
         [
           "Caipirinha",
-          "",
+          "Cachaça, citron",
           [
             [
               "",
@@ -3410,7 +3410,7 @@
         ],
         [
           "Sex on the Beach",
-          "",
+          "Chambord, Chambery, vodka, jus d'orange",
           [
             [
               "",
@@ -3423,7 +3423,7 @@
         ],
         [
           "Blue Lagoon",
-          "",
+          "Vodka, curaçao bleu, citron",
           [
             [
               "",
@@ -3436,7 +3436,7 @@
         ],
         [
           "Margarita",
-          "",
+          "Cointreau, tequila, citron",
           [
             [
               "",
@@ -3449,7 +3449,7 @@
         ],
         [
           "Tequila Sunrise",
-          "",
+          "Tequila, jus d'orange, grenadine",
           [
             [
               "",
@@ -3462,7 +3462,7 @@
         ],
         [
           "La Passionnée",
-          "",
+          "Vodka, rhum blanc, triple sec, menthe, citron",
           [
             [
               "",
@@ -3475,7 +3475,7 @@
         ],
         [
           "Chocolatini",
-          "",
+          "Bailey's, Kahlúa, Nutella, vodka",
           [
             [
               "",
@@ -3488,7 +3488,7 @@
         ],
         [
           "Jäger Bomb",
-          "",
+          "Jägermeister, Red Bull",
           [
             [
               "",
