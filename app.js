@@ -132,42 +132,75 @@
 
   function renderCategoryFilters() {
     const filters = $("#category-filters");
-    const select = $("#category-select");
-    if (!filters || !select) return;
+    if (!filters) return;
 
     filters.replaceChildren();
-    select.replaceChildren();
 
     const total = currentCategories().reduce((sum, item) => sum + item.items.length, 0);
+    const categories = [
+      { id: "all", name: "Toutes", count: total },
+      ...currentCategories().map(category => ({
+        id: category.id,
+        name: category.name,
+        count: category.items.length
+      }))
+    ];
 
-    const allButton = document.createElement("button");
-    allButton.type = "button";
-    allButton.className = "filter-chip" + (state.category === "all" ? " is-active" : "");
-    allButton.dataset.category = "all";
-    allButton.textContent = "Toutes (" + total + ")";
-    filters.append(allButton);
-
-    const allOption = document.createElement("option");
-    allOption.value = "all";
-    allOption.textContent = "Toutes les catégories (" + total + ")";
-    select.append(allOption);
-
-    currentCategories().forEach(category => {
+    categories.forEach(category => {
       const button = document.createElement("button");
+      const active = state.category === category.id;
       button.type = "button";
-      button.className = "filter-chip" +
-        (state.category === category.id ? " is-active" : "");
+      button.className = "filter-chip" + (active ? " is-active" : "");
       button.dataset.category = category.id;
-      button.textContent = category.name + " · " + category.items.length;
+      button.setAttribute("aria-pressed", String(active));
+      button.textContent = category.name;
       filters.append(button);
-
-      const option = document.createElement("option");
-      option.value = category.id;
-      option.textContent = category.name + " (" + category.items.length + ")";
-      select.append(option);
     });
 
-    select.value = state.category;
+    requestAnimationFrame(() => {
+      keepActiveCategoryVisible();
+      syncCategoryArrows();
+    });
+  }
+
+  function keepActiveCategoryVisible() {
+    const rail = $("#category-filters");
+    const active = rail?.querySelector(".filter-chip.is-active");
+    if (!rail || !active) return;
+
+    const left = active.offsetLeft;
+    const right = left + active.offsetWidth;
+    const viewLeft = rail.scrollLeft;
+    const viewRight = viewLeft + rail.clientWidth;
+
+    if (left < viewLeft) {
+      rail.scrollTo({ left: Math.max(0, left - 10), behavior: "smooth" });
+    } else if (right > viewRight) {
+      rail.scrollTo({ left: right - rail.clientWidth + 10, behavior: "smooth" });
+    }
+  }
+
+  function syncCategoryArrows() {
+    const rail = $("#category-filters");
+    const previous = $("#category-prev");
+    const next = $("#category-next");
+    if (!rail || !previous || !next) return;
+
+    const maxScroll = Math.max(0, rail.scrollWidth - rail.clientWidth);
+    previous.disabled = maxScroll < 2 || rail.scrollLeft <= 2;
+    next.disabled = maxScroll < 2 || rail.scrollLeft >= maxScroll - 2;
+  }
+
+  function scrollCategoryRail(direction) {
+    const rail = $("#category-filters");
+    if (!rail) return;
+
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const distance = Math.max(150, rail.clientWidth * 0.72);
+    rail.scrollBy({
+      left: direction * distance,
+      behavior: reducedMotion ? "auto" : "smooth"
+    });
   }
 
   function createPriceButton(product, category, productIndex, priceIndex, price) {
@@ -648,11 +681,16 @@
       renderMenu();
     });
 
-    $("#category-select")?.addEventListener("change", event => {
-      state.category = event.target.value;
-      renderCategoryFilters();
-      renderMenu();
+    $("#category-prev")?.addEventListener("click", () => scrollCategoryRail(-1));
+    $("#category-next")?.addEventListener("click", () => scrollCategoryRail(1));
+    $("#category-filters")?.addEventListener("scroll", syncCategoryArrows, { passive: true });
+    $("#category-filters")?.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+        scrollCategoryRail(event.key === "ArrowLeft" ? -1 : 1);
+        event.preventDefault();
+      }
     });
+    window.addEventListener("resize", syncCategoryArrows, { passive: true });
 
     $("#menu-search")?.addEventListener("input", renderMenu);
 

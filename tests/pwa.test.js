@@ -27,11 +27,11 @@ test('service-worker precache entries all exist', () => {
     const file = path.resolve(root, asset.replace(/^\.\//, ''));
     assert.ok(fs.existsSync(file), 'Missing precache asset: ' + asset);
   }
-  assert.match(worker, /arc-en-ciel-unified-wow-20261228/);
+  assert.match(worker, /arc-en-ciel-refined-20261228/);
 });
 
 test('homepage links manifest, SVG favicon and deferred app script', () => {
   assert.match(html, /rel=["']manifest["'][^>]+manifest\.webmanifest/);
   assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg/);
-  assert.match(html, /app\.js\?v=20261228-unified-wow["'][^>]*defer/);
+  assert.match(html, /app\.js\?v=20261228-refined["'][^>]*defer/);
 });

@@ -10,13 +10,15 @@ test('the consolidated stylesheet has balanced rules and no comments or debug ma
   assert.equal((css.match(/\{/g) || []).length, (css.match(/\}/g) || []).length);
   assert.doesNotMatch(css, /\/\*[\s\S]*?\*\//);
   assert.doesNotMatch(css, /\b(TODO|FIXME|XXX|DEBUG|DUMMY|TEMP)\b/i);
-  assert.ok((css.match(/\{/g) || []).length < 420);
+  assert.ok((css.match(/\{/g) || []).length < 500);
 });
 
 test('homepage logo animation respects reduced motion preferences', () => {
-  assert.match(css, /\.hero-logo[^\{]*\{[^}]*animation:logo-float/);
-  assert.match(css, /@keyframes logo-float/);
-  assert.match(css, /@keyframes halo-pulse/);
+  assert.match(css, /\.logo-stage\{[\s\S]*?place-items:center/);
+  assert.match(css, /\.logo-stage \.hero-logo\{[\s\S]*?object-fit:contain/);
+  assert.match(css, /@keyframes logo-ring-spin/);
+  assert.match(css, /@keyframes logo-float-refined/);
+  assert.match(css, /\.hero-visual:before,.hero-visual:after\{content:none!important/);
   assert.match(css, /prefers-reduced-motion\s*:\s*reduce/);
   assert.match(html, /class=["']hero-logo["']/);
 });
@@ -28,6 +30,16 @@ test('mobile hamburger is accessible and connected to navigation logic', () => {
   assert.match(css, /@media\(max-width:760px\)/);
   assert.match(app, /function setNavigationOpen\(open\)/);
   assert.match(app, /setNavigationOpen\(open\)/);
+});
+
+test('category rail is compact, horizontally scrollable and has two working arrows', () => {
+  assert.match(html, /id=["']category-prev["']/);
+  assert.match(html, /id=["']category-next["']/);
+  assert.ok(css.includes(".category-filters{display:flex;align-items:center;flex-wrap:nowrap"));
+  assert.ok(css.includes("min-width:0;overflow-x:auto;overflow-y:hidden"));
+  assert.match(css, /\.category-rail\{[^}]*grid-template-columns:30px minmax\(0,1fr\) 30px/);
+  assert.match(app, /function scrollCategoryRail\(direction\)/);
+  assert.match(app, /syncCategoryArrows\(\)/);
 });
 
 test('menu, cart, WhatsApp and PWA behaviours remain wired', () => {

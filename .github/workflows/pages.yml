@@ -32,7 +32,6 @@ jobs:
           node --check sw.js
           node -e "JSON.parse(require('fs').readFileSync('manifest.webmanifest', 'utf8'))"
           node -e "JSON.parse(require('fs').readFileSync('data/menu.json', 'utf8'))"
-          node -e "JSON.parse(require('fs').readFileSync('data/menu.json', 'utf8'))"
           node -e "JSON.parse(require('fs').readFileSync('data/restaurant.json', 'utf8'))"
       - name: Run integrity, menu and PWA tests
         run: npm test

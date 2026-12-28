@@ -24,8 +24,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261228-unified-wow">
-  <script src="./app.js?v=20261228-unified-wow" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261228-refined">
+  <script src="./app.js?v=20261228-refined" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -56,10 +56,16 @@
         <div class="hero-meta"><span>07:30 — 00:00 <small>DIM. À JEU.</small></span><i></i><span>07:30 — 02:30 <small>VEN. & SAM.</small></span></div>
       </div>
       <div class="hero-visual">
-        <div class="logo-halo"></div>
-        <img src="./assets/logo-mark.webp" alt="Logo arc-en-ciel L’Arc-en-ciel avec cuillère, fourchette et couteau" class="hero-logo" width="420" height="420" fetchpriority="high" decoding="async">
+        <div class="logo-stage" aria-label="Logo animé du Restaurant L’Arc-en-ciel">
+          <div class="logo-halo" aria-hidden="true"></div>
+          <img src="./assets/logo-mark.webp" alt="Emblème arc-en-ciel avec cuillère, fourchette et couteau" class="hero-logo" width="420" height="420" fetchpriority="high" decoding="async">
+          <span class="logo-orbit-dot" aria-hidden="true"></span>
+        </div>
+        <div class="hero-brand-caption">
+          <strong>L’Arc-en-ciel</strong>
+          <span>RESTAURANT · CAFÉ · TERRASSE</span>
+        </div>
         <div class="hero-stamp"><strong>100%</strong><span>saveurs<br>et partage</span></div>
-        <div class="hero-side-note">ORIENTAL <b>×</b> MEXICAIN</div>
       </div>
       <div class="hero-bottom"><span>LA QUALITÉ À VOTRE SERVICE</span><span>COCODY · ABIDJAN</span></div>
     </section>
@@ -75,8 +81,11 @@
       </div>
       <div class="menu-unified-label"><span class="unified-pulse"></span> UNE SEULE CARTE · RESTAURANT, CAVE & BAR LOUNGE</div>
       <div class="menu-tools">
-        <div class="category-filters" id="category-filters" aria-label="Catégories de la carte"></div>
-        <label class="category-select-wrap"><span>Filtrer par catégorie</span><select id="category-select" aria-label="Choisir une catégorie"><option value="all">Toutes les catégories</option></select></label>
+        <div class="category-rail" aria-label="Parcourir les catégories">
+          <button class="category-arrow" id="category-prev" type="button" aria-label="Catégories précédentes" disabled><span aria-hidden="true">‹</span></button>
+          <div class="category-filters" id="category-filters" aria-label="Catégories de la carte" tabindex="0"></div>
+          <button class="category-arrow" id="category-next" type="button" aria-label="Catégories suivantes"><span aria-hidden="true">›</span></button>
+        </div>
         <label class="search-box"><span aria-hidden="true">⌕</span><input id="menu-search" type="search" placeholder="Rechercher un plat, une boisson…" aria-label="Rechercher dans la carte"><kbd>⌘ K</kbd></label>
       </div>
       <div class="menu-summary"><span id="menu-section-title">Carte Restaurant</span><span id="menu-count"></span></div>
