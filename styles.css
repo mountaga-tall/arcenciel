@@ -19,7 +19,7 @@ img{max-width:100%;display:block}
 .site-header{height:var(--header-height);padding:0 max(22px,calc((100vw - var(--max))/2));display:flex;align-items:center;justify-content:space-between;gap:24px;position:sticky;top:0;z-index:1100;background:rgba(255,255,255,.86);border-bottom:1px solid rgba(0,0,0,.08);box-shadow:0 8px 28px rgba(0,0,0,.045);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);transition:background .25s,box-shadow .25s}
 body[data-theme="dark"] .site-header{background:rgba(15,15,15,.86);border-color:rgba(255,255,255,.1)}
 .brand,.footer-brand{display:flex;align-items:center;gap:11px;min-width:max-content}
-.brand img{width:52px;height:52px;object-fit:contain;flex:0 0 auto}
+.brand img{width:48px;height:48px;object-fit:contain;flex:0 0 48px;padding:1px;border-radius:50%;background:#080808;box-shadow:0 3px 12px rgba(0,0,0,.18)}
 .brand-copy,.footer-brand span{display:flex;flex-direction:column;line-height:1}
 .brand-copy strong,.footer-brand strong{font:700 1.55rem/1 var(--display);letter-spacing:.035em}
 .brand-copy small,.footer-brand small{font-size:.5rem;letter-spacing:.13em;color:var(--muted);margin-top:6px}
@@ -166,7 +166,7 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
 .rating small{color:var(--muted);font-size:.6rem}
 .payment-note{padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.6rem}
 .site-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px max(24px,calc((100vw - var(--max))/2));background:var(--black);color:#fff}
-.footer-brand img{width:44px;height:44px;object-fit:contain}
+.footer-brand img{width:42px;height:42px;flex:0 0 42px;padding:1px;object-fit:contain;border-radius:50%;background:#080808;box-shadow:0 3px 12px rgba(0,0,0,.18)}
 .footer-brand strong{font-size:1.35rem}
 .footer-brand small{color:#777}
 .site-footer>p{font:600 1rem var(--display);letter-spacing:.06em;background:var(--rainbow-horizontal);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -234,7 +234,7 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
   :root{--header-height:72px}
   .site-header{padding-inline:15px;gap:10px}
   .brand{gap:7px}
-  .brand img{width:43px;height:43px}
+  .brand img{width:40px;height:40px;flex-basis:40px}
   .brand-copy strong{font-size:1.35rem}
   .brand-copy small{font-size:.45rem;letter-spacing:.09em}
   .main-nav{position:absolute;top:var(--header-height);left:0;right:0;z-index:1101;display:none;flex-direction:column;gap:0;margin:0;padding:10px 20px 18px;border-bottom:1px solid var(--line);background:var(--paper);box-shadow:0 20px 30px rgba(0,0,0,.1)}
@@ -303,7 +303,7 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
   .site-footer{display:grid;grid-template-columns:1fr auto;gap:9px;padding:24px 18px}
   .site-footer>p{grid-column:1/-1;grid-row:2;margin:0}
   .site-footer>span{font-size:.5rem;text-align:right}
-  .footer-brand img{width:38px;height:38px}
+  .footer-brand img{width:38px;height:38px;flex-basis:38px}
   .whatsapp-float{right:13px;bottom:calc(14px + env(safe-area-inset-bottom));padding:11px 13px}
   .whatsapp-float span{display:none}
   .whatsapp-float svg{width:24px;height:24px}
@@ -318,7 +318,7 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
 }
 @media(max-width:380px){
   .brand-copy strong{font-size:1.2rem}
-  .brand img{width:38px;height:38px}
+  .brand img{width:36px;height:36px;flex-basis:36px}
   .theme-toggle,.menu-toggle{width:31px;height:31px}
   .cart-trigger{width:32px;height:32px}
   .hero h1{font-size:4rem}
