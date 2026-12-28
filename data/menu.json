@@ -1,5 +1,5 @@
 {
-  "title": "Carte complète — Restaurant, Cave & Bar Lounge",
+  "title": "Carte officielle corrigée — Restaurant, Cafétéria, Shisha & Bar Lounge",
   "categories": [
     [
       "petit-dejeuner",
@@ -257,7 +257,7 @@
           [
             [
               "",
-              3000
+              5000
             ]
           ],
           "",
@@ -451,7 +451,7 @@
           [
             [
               "",
-              4000
+              5000
             ]
           ],
           "",
@@ -529,7 +529,7 @@
           [
             [
               "",
-              6000
+              7000
             ]
           ],
           "Signature",
@@ -587,7 +587,7 @@
           [
             [
               "",
-              4500
+              5000
             ]
           ],
           "",
@@ -600,7 +600,7 @@
           [
             [
               "",
-              5000
+              6000
             ]
           ],
           "Signature",
@@ -626,7 +626,7 @@
           [
             [
               "",
-              5000
+              6000
             ]
           ],
           "",
@@ -1003,7 +1003,7 @@
         ],
         [
           "Plat brochette mixte",
-          "3 brochettes, filet de bœuf, taouk et kafta, homos, assiette de légumes, portion de frite",
+          "3 brochettes : filet de bœuf, taouk et kafta, homos, légumes, portion de frite",
           [
             [
               "",
@@ -1011,7 +1011,7 @@
             ]
           ],
           "Signature",
-          true,
+          false,
           ""
         ],
         [
@@ -1043,6 +1043,32 @@
         [
           "Plat filet de mouton",
           "3 pièces de filet de viande de mouton, homos, assiette de légumes, portion de frite",
+          [
+            [
+              "",
+              10000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Plat brochette ailes de poulet (12 ailes)",
+          "2 brochettes de 6 ailes de poulet, pâte d'ail, assiette de légumes, portion de frite",
+          [
+            [
+              "",
+              7500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Plat côtelette",
+          "3 côtelettes de viande de mouton, homos, assiette de légumes, portion de frite",
           [
             [
               "",
@@ -1155,6 +1181,45 @@
           "",
           true,
           ""
+        ],
+        [
+          "Brochettes de gambas",
+          "Gambas braisées avec onion rings, frites, ketchup et mayonnaise",
+          [
+            [
+              "",
+              10000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Carpe braisée",
+          "Carpe braisée avec onion rings, frites, ketchup et mayonnaise",
+          [
+            [
+              "",
+              10000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Darnes de saumon",
+          "Darnes de saumon accompagnées de frites",
+          [
+            [
+              "",
+              12000
+            ]
+          ],
+          "",
+          false,
+          ""
         ]
       ]
     ],
@@ -1181,7 +1246,7 @@
           [
             [
               "",
-              8000
+              9000
             ]
           ],
           "",
@@ -1193,8 +1258,12 @@
           "Poulet rôti en entier, assiette de légumes, pâte à ail, plat de frite, pain",
           [
             [
-              "",
-              8500
+              "Sans accompagnement",
+              7500
+            ],
+            [
+              "Avec frites",
+              9000
             ]
           ],
           "",
@@ -1206,8 +1275,12 @@
           "Poulet braisé en entier, assiette de légumes, pâte à ail, plat de frite, pain",
           [
             [
-              "",
+              "Sans accompagnement",
               8500
+            ],
+            [
+              "Avec frites",
+              10000
             ]
           ],
           "",
@@ -1219,8 +1292,12 @@
           "Poulet rôti, assiette de légumes, pâte à ail, plat de frite, pain",
           [
             [
-              "",
-              5000
+              "Sans accompagnement",
+              4000
+            ],
+            [
+              "Avec frites",
+              5500
             ]
           ],
           "",
@@ -1233,7 +1310,7 @@
           [
             [
               "",
-              10000
+              11000
             ]
           ],
           "",
@@ -1246,7 +1323,7 @@
           [
             [
               "",
-              8500
+              9500
             ]
           ],
           "",
@@ -1255,7 +1332,7 @@
         ],
         [
           "Poulet pané",
-          "Poulet entier croustillant, salade choux, pâte à ail, portion de frite",
+          "Poulet entier croustillant, salade chou, pâte à ail, portion de frite",
           [
             [
               "",
@@ -1268,11 +1345,41 @@
         ],
         [
           "1/2 Poulet pané",
-          "Poulet croustillant, salade choux, pâte à ail, portion de frite",
+          "Poulet croustillant, salade chou, pâte à ail, portion de frite",
           [
             [
               "",
               7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "1/2 Poulet braisé",
+          "Poulet braisé, assiette de légumes, pâte à ail, sans frite, pain",
+          [
+            [
+              "Sans frites",
+              4500
+            ],
+            [
+              "Avec frites",
+              6000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "1/2 Poulet grillé",
+          "Poulet grillé, assiette de légumes, pâte à ail, plat de frite, pain",
+          [
+            [
+              "",
+              6500
             ]
           ],
           "",
@@ -1291,7 +1398,7 @@
           [
             [
               "",
-              6000
+              7000
             ]
           ],
           "",
@@ -1304,7 +1411,7 @@
           [
             [
               "",
-              6000
+              7000
             ]
           ],
           "",
@@ -1317,7 +1424,7 @@
           [
             [
               "",
-              6000
+              7000
             ]
           ],
           "",
@@ -1330,7 +1437,7 @@
           [
             [
               "",
-              7000
+              8000
             ]
           ],
           "",
@@ -1340,6 +1447,19 @@
         [
           "Plat mixte de 3 choix",
           "Viande, poulet, merguez, saucisse, cervelle, gésier, foie, rosto, etc.",
+          [
+            [
+              "",
+              7000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Plat de chawarma mix",
+          "3 choix : gésiers, foie de bœuf, foie de poulet, rognons, merguez, sojok, poulet, viande ou cervelle ; légumes frais, pâte à ail, pain",
           [
             [
               "",
@@ -2197,7 +2317,7 @@
           [
             [
               "",
-              3000
+              4000
             ]
           ],
           "",
@@ -2210,7 +2330,7 @@
           [
             [
               "",
-              3000
+              4000
             ]
           ],
           "",
@@ -2281,7 +2401,7 @@
           [
             [
               "",
-              20000
+              25000
             ]
           ],
           "",
@@ -2765,7 +2885,7 @@
           [
             [
               "",
-              1500
+              1000
             ]
           ],
           "",
@@ -2777,7 +2897,11 @@
           "Energy drink",
           [
             [
-              "",
+              "Sans accompagnement",
+              2000
+            ],
+            [
+              "Avec frites",
               2500
             ]
           ],
@@ -2791,7 +2915,7 @@
           [
             [
               "",
-              2000
+              1500
             ]
           ],
           "",
@@ -2803,7 +2927,11 @@
           "",
           [
             [
-              "",
+              "Sans accompagnement",
+              1500
+            ],
+            [
+              "Avec frites",
               2000
             ]
           ],
@@ -2870,6 +2998,45 @@
             [
               "",
               500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Eau minérale 0,5 L",
+          "Bouteille",
+          [
+            [
+              "",
+              500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Eau minérale 1,5 L / 1 L",
+          "Bouteille",
+          [
+            [
+              "",
+              1000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Bières grandes",
+          "Heineken, Beaufort, Guinness, Castel, Ivoire Bleu, Ivoire Black, Chill, Desperados, Budweiser, Corona",
+          [
+            [
+              "",
+              2000
             ]
           ],
           "",
@@ -2973,8 +3140,42 @@
           "",
           [
             [
+              "Sans accompagnement",
+              1500
+            ],
+            [
+              "Avec frites",
+              2000
+            ],
+            [
+              "Avec frites",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Café latte / Cappuccino / Chocolats chauds",
+          "Tasse",
+          [
+            [
               "",
               2000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Café latte caramel / chocolat",
+          "Tasse",
+          [
+            [
+              "",
+              2500
             ]
           ],
           "",
@@ -3345,6 +3546,160 @@
             [
               "12",
               10000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Shooters classiques",
+          "Tequila, Rhum, Tabasco, Jägermeister, Chiwawa, Cucaracha, Kiss Cool, B-52, Kamikaze, Blow Job, Bazooka, Bombay",
+          [
+            [
+              "1–2",
+              2000
+            ],
+            [
+              "3",
+              5000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Shooters fruités",
+          "Fraise, Framboise, Grenadine, Pêche, Passion, Citron, Pomme, Caramel, Bubble Gum",
+          [
+            [
+              "6",
+              5000
+            ],
+            [
+              "12",
+              10000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jus naturels — carte resto",
+          "Orange, ananas, mangue, pamplemousse",
+          [
+            [
+              "",
+              3000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jus naturels — menu bar",
+          "Orange, ananas, mangue, pamplemousse",
+          [
+            [
+              "",
+              3500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Limonade — carte resto",
+          "Passion, menthe, pomme, carotte",
+          [
+            [
+              "",
+              3500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Limonade — menu bar",
+          "Passion, menthe, pomme, carotte",
+          [
+            [
+              "",
+              4000
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Cocktail de jus de fruit",
+          "Jus frais mixés",
+          [
+            [
+              "Carte resto",
+              4000
+            ],
+            [
+              "Menu bar",
+              4500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Banane au lait et miel",
+          "Boisson fraîche",
+          [
+            [
+              "Carte resto",
+              4000
+            ],
+            [
+              "Menu bar",
+              4500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jus de bissap",
+          "Jus naturel",
+          [
+            [
+              "Carte resto",
+              3000
+            ],
+            [
+              "Menu bar",
+              3500
+            ]
+          ],
+          "",
+          false,
+          ""
+        ],
+        [
+          "Jus de gingembre",
+          "Jus naturel",
+          [
+            [
+              "Carte resto",
+              3000
+            ],
+            [
+              "Menu bar",
+              3500
             ]
           ],
           "",
