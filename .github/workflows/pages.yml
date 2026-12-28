@@ -1,21 +1,17 @@
 name: Deploy Arc-en-ciel to GitHub Pages
-
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: arcenciel-pages
   cancel-in-progress: true
-
 jobs:
   validate:
     runs-on: ubuntu-latest
