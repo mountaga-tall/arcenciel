@@ -62,5 +62,6 @@ test('fresh juices distinguish restaurant and bar prices', () => {
 test('wine references without a communicated price stay unpriced', () => {
   const wines = category('lounge-vins');
   assert.ok(wines[2].some(item => item[0] === 'Valentino' && item[2].length === 0));
-  assert.ok(wines[2].some(item => item[0] === "Croix d'Amour" && item[2].length === 0));
+  assert.ok(wines[2].some(item => item[0] === "Croix d'Amour" && item[2].length === 0 && item[5] === 'Prix sur demande'));
+  assert.match(fs.readFileSync(path.join(process.cwd(), 'app.js'), 'utf8'), /product\.note \|\| "Prix non communiqué sur la carte"/);
 });
