@@ -17,7 +17,7 @@ test('catalogue remains unified, categorized and free of duplicate category IDs'
   assert.ok(category('lounge-vins'));
 });
 test('all product names are unique across the unified catalogue', () => {
-  const names = menu.categories.flatMap(group => group[2].map(item => item[0].normalize('NFD').replace(/\\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()));
+  const names = menu.categories.flatMap(group => group[2].map(item => item[0].normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()));
   assert.equal(new Set(names).size, names.length);
 });
 test('all products have names, descriptions and valid positive prices when priced', () => {
