@@ -326,7 +326,7 @@ body[data-theme="dark"] .menu-card{background:rgba(255,255,255,.045)}
 .unified-pulse{width:9px;height:9px;border-radius:50%;background:var(--rainbow-horizontal);box-shadow:0 0 0 5px rgba(0,223,240,.1),0 0 18px rgba(0,223,240,.5);animation:unified-pulse 2s ease-in-out infinite}
 .hero-stamp,.hero-side-note{z-index:3}
 @keyframes unified-pulse{0%,100%{transform:scale(.9);opacity:.7}50%{transform:scale(1.2);opacity:1}}
-@media(max-width:760px){.menu-toggle{width:39px;height:39px;flex-basis:39px;padding:9px}.hero-visual:before{inset:2%;padding:2px}.hero-visual:after{inset:-3%}}
+@media(max-width:760px){.menu-toggle{width:39px;height:39px;flex-basis:39px;padding:9px}}
 .hero-brand-caption{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin-top:-5px;text-align:center}
 .hero-brand-caption strong{font:600 clamp(2.1rem,3.4vw,3.2rem)/.95 var(--display);letter-spacing:.035em;color:#fff}
 .hero-brand-caption span{font-size:.55rem;letter-spacing:.21em;color:rgba(255,255,255,.62)}

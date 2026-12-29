@@ -29,6 +29,7 @@ test('header, hero and footer each use the same single SVG emblem', () => {
 test('the logo has no second CSS image, contour or orbital animation', () => {
   assert.doesNotMatch(css, /\.logo-stage:before\s*\{/);
   assert.doesNotMatch(css, /\.logo-stage:after\s*\{/);
+  assert.doesNotMatch(css, /\.hero-visual:(?:before|after)/);
   assert.doesNotMatch(css, /\.logo-orbit-dot/);
   assert.doesNotMatch(css, /@keyframes logo-ring-spin/);
   assert.doesNotMatch(css, /\.logo-stage:(?:before|after)/);
