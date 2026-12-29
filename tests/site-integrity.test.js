@@ -47,7 +47,7 @@ test('HTML IDs are unique and header logo, favicon and hamburger exist', () => {
   assert.match(source, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261229-visual-fix/i);
   assert.doesNotMatch(source, /rel=["']icon["'][^>]+logo-mark\.webp/i);
   assert.match(source, /class=["']brand["'][\s\S]*?assets\/icon\.svg\?v=20261229-visual-fix/);
-  assert.match(source, /class=["']logo-stage["'][\s\S]*?src=["']\.\/assets\/logo-mark\.webp["'][\s\S]*?class=["']hero-logo["']/);
+  assert.match(source, /class=["']logo-stage["'][\s\S]*?src=["']\.\/assets\/icon\.svg\?v=20261229-visual-fix["'][\s\S]*?class=["']hero-logo["']/);
   assert.match(source, /class=["']hero-brand-caption["']/);
   assert.doesNotMatch(source, /id=["']category-select["']/);
   assert.match(source, /class=["']whatsapp-float["'][^>]*aria-label=/);
