@@ -25,11 +25,11 @@ test('service-worker precache entries all exist', () => {
     const file = path.resolve(root, asset.replace(/^\.\//, ''));
     assert.ok(fs.existsSync(file), 'Missing precache asset: ' + asset);
   }
-  assert.match(worker, /arc-en-ciel-menu-20261228-v2/);
+  assert.match(worker, /arc-en-ciel-visual-20261229-1/);
 });
 test('homepage links manifest, SVG favicon and deferred app script', () => {
   assert.match(html, /rel=["']manifest["'][^>]+manifest\.webmanifest/);
-  assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261228-menu-v2/);
+  assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261229-visual-fix/);
   assert.equal([...html.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1);
-  assert.match(html, /app\.js\?v=20261228-menu-v2["'][^>]*defer/);
+  assert.match(html, /app\.js\?v=20261229-visual-fix["'][^>]*defer/);
 });

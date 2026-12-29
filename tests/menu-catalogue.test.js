@@ -9,7 +9,7 @@ const product = (id, name) => category(id)?.[2].find(item => item[0] === name);
 const prices = (id, name) => product(id, name)?.[2].map(price => price[1]);
 test('catalogue remains unified, categorized and free of duplicate category IDs', () => {
   assert.equal(menu.categories.length, 31);
-  assert.equal(count(), 220);
+  assert.equal(count(), 221);
   assert.equal(new Set(menu.categories.map(item => item[0])).size, 31);
   assert.ok(category('petit-dejeuner'));
   assert.ok(category('pizzas'));
@@ -64,4 +64,11 @@ test('wine references without a communicated price stay unpriced', () => {
   assert.ok(wines[2].some(item => item[0] === 'Valentino' && item[2].length === 0));
   assert.ok(wines[2].some(item => item[0] === "Croix d'Amour" && item[2].length === 0 && item[5] === 'Prix sur demande'));
   assert.match(fs.readFileSync(path.join(process.cwd(), 'app.js'), 'utf8'), /product\.note \|\| "Prix non communiqué sur la carte"/);
+});
+test('Choukouya de mouton is offered in the two new portion sizes', () => {
+  assert.deepEqual(prices('grill', 'Choukouya de mouton'), [6000, 10000]);
+  assert.deepEqual(product('grill', 'Choukouya de mouton')?.[2], [
+    ['Petit · 300 g', 6000],
+    ['Grand · 600 g', 10000]
+  ]);
 });

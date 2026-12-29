@@ -44,9 +44,9 @@ test('HTML IDs are unique and header logo, favicon and hamburger exist', () => {
   const source = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const ids = [...source.matchAll(/\bid=["']([^"']+)["']/g)].map(match => match[1]);
   assert.deepEqual(ids.filter((id, index) => ids.indexOf(id) !== index), []);
-  assert.match(source, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261228-menu-v2/i);
-  assert.doesNotMatch(source, /rel=["']icon["'][^>]+logo-mark\.webp/i);
-  assert.match(source, /class=["']brand["'][\s\S]*?assets\/icon\.svg\?v=20261228-menu-v2/);
+  assert.match(source, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261229-visual-fix/i);
+  assert.doesNotMatch(source, /rel=["']icon["'][^>]+icon\.svg\?v=20261229-visual-fix/i);
+  assert.match(source, /class=["']brand["'][\s\S]*?assets\/icon\.svg\?v=20261229-visual-fix/);
   assert.match(source, /class=["']logo-stage["'][\s\S]*?src=["']\.\/assets\/logo-mark\.webp["'][\s\S]*?class=["']hero-logo["']/);
   assert.match(source, /class=["']hero-brand-caption["']/);
   assert.doesNotMatch(source, /id=["']category-select["']/);
@@ -56,8 +56,8 @@ test('HTML IDs are unique and header logo, favicon and hamburger exist', () => {
   assert.match(source, /id=["']menu-toggle["'][\s\S]*?<span><\/span><span><\/span><span><\/span>/);
   assert.equal([...source.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1, "app.js must only be loaded once");
   assert.match(source, /<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*defer/);
-  assert.match(source, /app\.js\?v=20261228-menu-v2/);
-  assert.match(source, /styles\.css\?v=20261228-menu-v2/);
+  assert.match(source, /app\.js\?v=20261229-visual-fix/);
+  assert.match(source, /styles\.css\?v=20261229-visual-fix/);
 });
 test('application source files do not contain empty code lines', () => {
   const files = [

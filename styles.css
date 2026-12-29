@@ -434,3 +434,34 @@ body.has-scrolled .whatsapp-float:before{opacity:1;transform:scale(1);animation:
 @keyframes whatsapp-rainbow-ring{to{transform:scale(1) rotate(360deg)}}
 @media(max-width:760px){.whatsapp-float{width:56px;height:56px;min-width:56px}.whatsapp-float svg{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){.whatsapp-float:before{animation:none!important}.logo-stage:before,.logo-orbit-dot{animation:none!important}}
+.brand img{width:56px;height:56px;flex:0 0 56px;padding:0;border:0;background:transparent;box-shadow:none;object-fit:contain}
+.hero-visual{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;width:100%;min-width:0;min-height:560px}
+.logo-stage{position:relative;display:grid;place-items:center;width:min(100%,470px);max-width:470px;aspect-ratio:1;margin:0 auto;overflow:visible;isolation:isolate}
+.logo-stage:before{inset:2.5%;padding:2px}
+.logo-stage .hero-logo{position:relative;z-index:2;display:block;width:92%;height:92%;max-width:none;aspect-ratio:1;object-fit:contain;object-position:center;clip-path:none;border:0;border-radius:0;background:transparent;box-shadow:none;margin:0;filter:drop-shadow(0 16px 22px rgba(0,0,0,.28));animation:logo-float-refined 6s ease-in-out infinite}
+.logo-stage .hero-stamp{position:absolute;right:-12px;top:34%;bottom:auto;width:84px;height:84px;min-width:84px;aspect-ratio:1;z-index:4;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.3);border-radius:50%;background:rgba(13,13,13,.92);box-shadow:0 8px 24px rgba(0,0,0,.34)}
+.logo-stage .hero-stamp strong{font-size:1.55rem}
+.logo-stage .hero-stamp span{font-size:.52rem;line-height:1.2}
+.logo-stage{--logo-orbit-radius:min(48vw,220px)}
+.hero-brand-caption{margin-top:-4px}
+@media(max-width:1050px){.hero-visual{min-height:520px}.logo-stage{width:min(100%,430px);max-width:430px;--logo-orbit-radius:min(43vw,198px)}}
+@media(max-width:760px){
+.brand img{width:46px;height:46px;flex-basis:46px}
+.hero{min-height:0;grid-template-columns:1fr;align-content:start;padding:48px 21px 82px}
+.hero-visual{position:relative;inset:auto;display:flex;flex-direction:column;width:100%;max-width:420px;min-height:0;margin:18px auto 0;opacity:1;pointer-events:auto}
+.logo-stage{width:min(86vw,350px);max-width:100%;--logo-orbit-radius:min(40vw,150px)}
+.logo-stage .hero-logo{width:92%;height:92%}
+.logo-stage .hero-stamp{right:-5px;top:34%;width:70px;height:70px;min-width:70px}
+.logo-stage .hero-stamp strong{font-size:1.25rem}
+.logo-stage .hero-stamp span{font-size:.45rem}
+.hero-brand-caption{margin-top:-2px}
+.hero-brand-caption strong{font-size:2.25rem}
+.hero-brand-caption span{font-size:.47rem;letter-spacing:.16em}
+}
+@media(max-width:380px){
+.brand img{width:42px;height:42px;flex-basis:42px}
+.logo-stage{width:min(84vw,310px);--logo-orbit-radius:min(39vw,130px)}
+.logo-stage .hero-stamp{right:-4px;top:34%;width:60px;height:60px;min-width:60px}
+.logo-stage .hero-stamp strong{font-size:1.08rem}
+.logo-stage .hero-stamp span{font-size:.4rem}
+}
