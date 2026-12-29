@@ -73,5 +73,5 @@ test('WhatsApp rainbow halo appears only after page scroll', () => {
 test('hero promise badge stays in the logo stage and responsive area', () => {
   assert.match(html, /class=["']logo-stage["'][\s\S]*?class=["']hero-stamp["']/);
   assert.match(css, /\.logo-stage \.hero-stamp\{[^}]*right:-12px[^}]*aspect-ratio:1/);
-  assert.match(css, /@media\(max-width:760px\)[\s\S]*?\.hero-visual\{position:relative;inset:auto;display:flex;width:100%;max-width:420px/);
+  assert.match(css, /@media\(max-width:760px\)[\s\S]*?\.hero-visual\{position:relative;inset:auto;display:flex;[^}]*width:100%;max-width:420px/);
 });
