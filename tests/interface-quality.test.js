@@ -24,7 +24,7 @@ test('header, hero and footer each use the same single SVG emblem', () => {
   assert.doesNotMatch(stage, /logo-orbit-dot/);
   assert.doesNotMatch(svg, /<linearGradient id="rim"/);
   assert.doesNotMatch(svg, /<circle[^>]+fill=["']#fff["']/i);
-  assert.match(svg, /r="232" fill="url\(#spectrum\)"/);
+  assert.match(svg, /r="237" fill="url\(#spectrum\)"/);
 });
 test('the logo has no second CSS image, contour or orbital animation', () => {
   assert.doesNotMatch(css, /\.logo-stage:before\s*\{/);
