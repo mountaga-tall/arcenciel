@@ -65,7 +65,7 @@ test('hero promise badge stays attached to the emblem and inside the responsive 
 });
 test('hero logo uses the clean SVG emblem without the white backing ring', () => {
   const svg = fs.readFileSync(path.join(process.cwd(), 'assets/icon.svg'), 'utf8');
-  assert.match(html, /class=["']hero-logo["'][^>]+src=["']\.\/assets\/icon\.svg\?v=20261229-visual-fix/);
+  assert.match(html, /src=["']\.\/assets\/icon\.svg\?v=20261229-visual-fix["'][^>]*class=["']hero-logo["']/);
   assert.doesNotMatch(svg, /<circle[^>]+fill=["']#fff["']/i);
   assert.match(svg, /r="224" fill="url\(#spectrum\)"/);
   assert.match(css, /\.logo-stage \.hero-logo\{[^}]*clip-path:none/);
