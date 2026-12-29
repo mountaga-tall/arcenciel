@@ -1,4 +1,4 @@
-const CACHE_NAME = "arc-en-ciel-visual-20261229-1";
+const CACHE_NAME = "arc-en-ciel-logo-single-20261229-1";
 const CACHE_PREFIX = "arc-en-ciel-";
 const CORE_ASSETS = [
   "./", "./index.html", "./404.html", "./styles.css", "./app.js",

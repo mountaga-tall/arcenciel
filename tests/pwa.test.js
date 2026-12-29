@@ -29,7 +29,7 @@ test('service-worker precache entries all exist', () => {
 });
 test('homepage links manifest, SVG favicon and deferred app script', () => {
   assert.match(html, /rel=["']manifest["'][^>]+manifest\.webmanifest/);
-  assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261229-visual-fix/);
+  assert.match(html, /rel=["']icon["'][^>]+assets\/icon\.svg\?v=20261229-single-emblem/);
   assert.equal([...html.matchAll(/<script\b[^>]*src=["'][^"']*app\.js[^"']*["'][^>]*>/gi)].length, 1);
-  assert.match(html, /app\.js\?v=20261229-visual-fix["'][^>]*defer/);
+  assert.match(html, /app\.js\?v=20261229-single-emblem["'][^>]*defer/);
 });
